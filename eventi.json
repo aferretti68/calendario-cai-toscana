@@ -67,8 +67,8 @@
     "data_fine": "2026-01-10",
     "durata_giorni": 5,
     "organizer": "LIVORNO",
-    "descrizione": "Settiman Bianca Santa Caterina Valfurva  (5 gg)",
-    "difficolta": "",
+    "descrizione": "Settimana Bianca Santa Caterina Valfurva  (5gg)",
+    "difficolta": "EAI",
     "link": "http://cailivorno.it"
   },
   {
@@ -95,16 +95,16 @@
     "mese_numero": 1,
     "mese_nome": "GENNAIO",
     "giorno": 11,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-01-11",
     "data_fine": "2026-01-11",
     "durata_giorni": 1,
     "organizer": "AREZZO",
     "descrizione": "Ciaspolata Serravalle",
-    "difficolta": "EEA",
+    "difficolta": "EAI",
     "link": "http://www.caiarezzo.it"
   },
   {
@@ -302,7 +302,7 @@
     "durata_giorni": 2,
     "organizer": "AREZZO",
     "descrizione": "Sci di fondo con CAI di Scandicci (2gg)",
-    "difficolta": "EEA",
+    "difficolta": "EAI",
     "link": "http://www.caiarezzo.it"
   },
   {
@@ -355,7 +355,7 @@
     "data_fine": "2026-01-20",
     "durata_giorni": 4,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "San Cassiano (4 gg)",
+    "descrizione": "San Cassiano (4gg)",
     "difficolta": "MS",
     "link": "http://www.caisesto.it/"
   },
@@ -374,7 +374,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Arrampicata alla falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -626,7 +626,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Sicuri in falesia",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -725,16 +725,16 @@
     "mese_numero": 1,
     "mese_nome": "GENNAIO",
     "giorno": 22,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-01-22",
     "data_fine": "2026-01-25",
     "durata_giorni": 4,
     "organizer": "VALDARNO SUPERIORE",
     "descrizione": "Vacanza sulla Neve - San Martino in Badia (4 gg)",
-    "difficolta": "E",
+    "difficolta": "EAI-F",
     "link": "http://www.caivaldarnosuperiore.it"
   },
   {
@@ -1130,7 +1130,7 @@
     "durata_giorni": 1,
     "organizer": "VIAREGGIO",
     "descrizione": "ANELLO SAV PIETRASANTA-CAPRIGLIA-CAPEZZANO MONTE",
-    "difficolta": "EAI",
+    "difficolta": "E",
     "link": "http://www.caiviareggio.it"
   },
   {
@@ -1157,10 +1157,10 @@
     "mese_numero": 1,
     "mese_nome": "GENNAIO",
     "giorno": 31,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-01-31",
     "data_fine": "2026-02-01",
     "durata_giorni": 2,
@@ -1256,7 +1256,7 @@
     "durata_giorni": 1,
     "organizer": "AREZZO",
     "descrizione": "Ciaspolata in Catenaia",
-    "difficolta": "EEA",
+    "difficolta": "EAI",
     "link": "http://www.caiarezzo.it"
   },
   {
@@ -1454,7 +1454,7 @@
     "durata_giorni": 2,
     "organizer": "AREZZO",
     "descrizione": "I canaloni del Terminillo (2gg)",
-    "difficolta": "EEA-PD",
+    "difficolta": "EAI-PD",
     "link": "http://www.caiarezzo.it"
   },
   {
@@ -1688,7 +1688,7 @@
     "durata_giorni": 1,
     "organizer": "PRATO",
     "descrizione": "Uscita su neve: Val Sestaione",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://www.caiprato.it/"
   },
   {
@@ -1787,10 +1787,10 @@
     "mese_numero": 2,
     "mese_nome": "FEBBRAIO",
     "giorno": 13,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-02-13",
     "data_fine": "2026-02-14",
     "durata_giorni": 2,
@@ -2426,7 +2426,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Arrampicata alla falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -3011,10 +3011,10 @@
     "mese_numero": 3,
     "mese_nome": "MARZO",
     "giorno": 1,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-03-01",
     "data_fine": "2026-03-01",
     "durata_giorni": 1,
@@ -3065,16 +3065,16 @@
     "mese_numero": 3,
     "mese_nome": "MARZO",
     "giorno": 1,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-03-01",
     "data_fine": "2026-03-01",
     "durata_giorni": 1,
     "organizer": "PONTREMOLI",
     "descrizione": "Lago Santo Parmense",
-    "difficolta": "E",
+    "difficolta": "EAI-F",
     "link": "http://www.caipontremoli.it"
   },
   {
@@ -3551,10 +3551,10 @@
     "mese_numero": 3,
     "mese_nome": "MARZO",
     "giorno": 8,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EAI",
+    "tipologia_descrizione": "Ambiente Innevato",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-03-08",
     "data_fine": "2026-03-08",
     "durata_giorni": 1,
@@ -3956,7 +3956,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Climb & Clean",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
@@ -3992,7 +3992,7 @@
     "durata_giorni": 1,
     "organizer": "PIETRASANTA",
     "descrizione": "In e-bike nel Parco di Migliarino-San Rossore",
-    "difficolta": "",
+    "difficolta": "MC",
     "link": "https://www.caipietrasanta.it/"
   },
   {
@@ -4118,7 +4118,7 @@
     "durata_giorni": 1,
     "organizer": "PRATO",
     "descrizione": "Orientamento all'Alpe di Cavarzano",
-    "difficolta": "",
+    "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
   {
@@ -4352,7 +4352,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Arrampicata alla falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -5324,7 +5324,7 @@
     "durata_giorni": 1,
     "organizer": "PRATO",
     "descrizione": "Falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://www.caiprato.it/"
   },
   {
@@ -5981,10 +5981,10 @@
     "mese_numero": 4,
     "mese_nome": "APRILE",
     "giorno": 12,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "SPE",
+    "tipologia_descrizione": "Speleologia",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-04-12",
     "data_fine": "2026-04-12",
     "durata_giorni": 1,
@@ -6458,7 +6458,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Arrampicata alla falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -6710,7 +6710,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Giochi arrampicata",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
@@ -6746,7 +6746,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Giochi di arrampicata",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
@@ -7358,7 +7358,7 @@
     "durata_giorni": 2,
     "organizer": "SIENA",
     "descrizione": "Festa dell’arrampicata a Celsa (2gg)",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -9122,7 +9122,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Arrampicata alla falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -10409,10 +10409,10 @@
     "mese_numero": 5,
     "mese_nome": "MAGGIO",
     "giorno": 30,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EEA",
+    "tipologia_descrizione": "Ferrate",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-05-30",
     "data_fine": "2026-05-31",
     "durata_giorni": 2,
@@ -11048,7 +11048,7 @@
     "durata_giorni": 2,
     "organizer": "SIENA",
     "descrizione": "Le vie lunghe del Monte Corchia (2gg)",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -11264,7 +11264,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Speleogita CAI Giovani",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
@@ -11336,7 +11336,7 @@
     "durata_giorni": 1,
     "organizer": "MASSA",
     "descrizione": "Arrampicata",
-    "difficolta": "EE",
+    "difficolta": "F",
     "link": "https://caimassa.com/"
   },
   {
@@ -12668,7 +12668,7 @@
     "durata_giorni": 1,
     "organizer": "SIENA",
     "descrizione": "Arrampicata alla falesia di Celsa",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
   {
@@ -13442,7 +13442,7 @@
     "durata_giorni": 1,
     "organizer": "PIETRASANTA",
     "descrizione": "Canyoning sul Rio Selvano (Fabbriche di Vallico)",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://www.caipietrasanta.it/"
   },
   {
@@ -13856,7 +13856,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Montagnaterapia: arrampicata",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
@@ -14225,10 +14225,10 @@
     "mese_numero": 7,
     "mese_nome": "LUGLIO",
     "giorno": 11,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "ALP",
+    "tipologia_descrizione": "Alpinismo",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-07-11",
     "data_fine": "2026-07-14",
     "durata_giorni": 4,
@@ -14261,10 +14261,10 @@
     "mese_numero": 7,
     "mese_nome": "LUGLIO",
     "giorno": 11,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EEA",
+    "tipologia_descrizione": "Ferrate",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-07-11",
     "data_fine": "2026-07-13",
     "durata_giorni": 3,
@@ -15107,10 +15107,10 @@
     "mese_numero": 7,
     "mese_nome": "LUGLIO",
     "giorno": 24,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EEA",
+    "tipologia_descrizione": "Ferrate",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-07-24",
     "data_fine": "2026-07-27",
     "durata_giorni": 4,
@@ -15493,7 +15493,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 2,
     "organizer": "PIETRASANTA",
-    "descrizione": "Il Gruppo Famiglie all’Alpe di Puntato (2 GG)",
+    "descrizione": "Il Gruppo Famiglie all’Alpe di Puntato (2 gg)",
     "difficolta": "E",
     "link": "https://www.caipietrasanta.it/"
   },
@@ -15727,8 +15727,8 @@
     "data_fine": "2026-08-06",
     "durata_giorni": 1,
     "organizer": "PIETRASANTA",
-    "descrizione": "Arrampigiocata con gli istruttori della Scuo la di Alpinismo Monteforato",
-    "difficolta": "",
+    "descrizione": "Arrampigiocata con gli istruttori della Scuola di Alpinismo Monteforato",
+    "difficolta": "F",
     "link": "https://www.caipietrasanta.it/"
   },
   {
@@ -16763,10 +16763,10 @@
     "mese_numero": 9,
     "mese_nome": "SETTEMBRE",
     "giorno": 5,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EEA",
+    "tipologia_descrizione": "Ferrate",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-09-05",
     "data_fine": "2026-09-07",
     "durata_giorni": 3,
@@ -16970,7 +16970,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Le Marmitte dei Giganti",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
@@ -17609,10 +17609,10 @@
     "mese_numero": 9,
     "mese_nome": "SETTEMBRE",
     "giorno": 13,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EEA",
+    "tipologia_descrizione": "Ferrate",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-09-13",
     "data_fine": "2026-09-13",
     "durata_giorni": 1,
@@ -18157,7 +18157,7 @@
     "data_fine": "2026-09-19",
     "durata_giorni": 1,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Cengia Garderone",
+    "descrizione": "Cengia Garnerone",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -19355,16 +19355,16 @@
     "mese_numero": 10,
     "mese_nome": "OTTOBRE",
     "giorno": 3,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
+    "tipologia_id": "EEA",
+    "tipologia_descrizione": "Ferrate",
+    "gruppo_id": 2,
+    "gruppo_descrizione": "Tecnico",
     "data_inizio": "2026-10-03",
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
     "descrizione": "Intersezionale Regionale Isola d'Elba (2 gg)",
-    "difficolta": "",
+    "difficolta": "EEA-F",
     "link": "http://cailivorno.it"
   },
   {
@@ -21038,7 +21038,7 @@
     "durata_giorni": 1,
     "organizer": "PRATO",
     "descrizione": "Giochi di arrampicata",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "https://www.caiprato.it/"
   },
   {
@@ -23071,7 +23071,7 @@
     "data_fine": "2026-11-22",
     "durata_giorni": 1,
     "organizer": "SIENA",
-    "descrizione": "Sulle orme di Baldassarre Audiberti (con CAI Sansepolcro)",
+    "descrizione": "Sulle orme di Baldassarre Audiberti (con CAI Sansepolcro) (TAM)",
     "difficolta": "E",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -23666,7 +23666,7 @@
     "durata_giorni": 1,
     "organizer": "LUCCA",
     "descrizione": "Prova di arrampicata di Natale",
-    "difficolta": "",
+    "difficolta": "F",
     "link": "http://www.cailucca.it/calendario"
   },
   {
