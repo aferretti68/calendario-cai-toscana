@@ -13,7 +13,7 @@
     "data_fine": "2026-01-06",
     "durata_giorni": 5,
     "organizer": "PISA",
-    "descrizione": "Gitino della Befana in Alta Val Rendena (5gg)",
+    "descrizione": "Gitino della Befana in Alta Val Rendena",
     "difficolta": "SA-SE-EAI-E",
     "link": "http://www.caipisa.it/"
   },
@@ -67,7 +67,7 @@
     "data_fine": "2026-01-10",
     "durata_giorni": 5,
     "organizer": "LIVORNO",
-    "descrizione": "Settimana Bianca Santa Caterina Valfurva  (5gg)",
+    "descrizione": "Settimana Bianca Santa Caterina Valfurva",
     "difficolta": "EAI",
     "link": "http://cailivorno.it"
   },
@@ -301,7 +301,7 @@
     "data_fine": "2026-01-18",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Sci di fondo con CAI di Scandicci (2gg)",
+    "descrizione": "Sci di fondo con CAI di Scandicci",
     "difficolta": "EAI",
     "link": "http://www.caiarezzo.it"
   },
@@ -355,7 +355,7 @@
     "data_fine": "2026-01-20",
     "durata_giorni": 4,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "San Cassiano (4gg)",
+    "descrizione": "San Cassiano",
     "difficolta": "MS",
     "link": "http://www.caisesto.it/"
   },
@@ -715,7 +715,7 @@
     "data_fine": "2026-01-25",
     "durata_giorni": 4,
     "organizer": "GROSSETO",
-    "descrizione": "Capri (4 gg)",
+    "descrizione": "Capri",
     "difficolta": "E-T",
     "link": "http://www.caigrosseto.it/"
   },
@@ -733,7 +733,7 @@
     "data_fine": "2026-01-25",
     "durata_giorni": 4,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Vacanza sulla Neve - San Martino in Badia (4 gg)",
+    "descrizione": "Vacanza sulla Neve - San Martino in Badia",
     "difficolta": "EAI-F",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -859,7 +859,7 @@
     "data_fine": "2026-01-26",
     "durata_giorni": 2,
     "organizer": "CASTELNUOVO GARFAGNANA",
-    "descrizione": "Ciaspolata in notturna a S. Pellegrino in Alpe (2 gg)",
+    "descrizione": "Ciaspolata in notturna a S. Pellegrino in Alpe",
     "difficolta": "EAI-F",
     "link": "www.garfagnanacai.it"
   },
@@ -1165,7 +1165,7 @@
     "data_fine": "2026-02-01",
     "durata_giorni": 2,
     "organizer": "CARRARA",
-    "descrizione": "Notturna al monte Marmagna, con luna piena (2 gg)",
+    "descrizione": "Notturna al monte Marmagna, con luna piena",
     "difficolta": "EAI-PD",
     "link": "https://www.caicarrara.it/"
   },
@@ -1453,7 +1453,7 @@
     "data_fine": "2026-02-05",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "I canaloni del Terminillo (2gg)",
+    "descrizione": "I canaloni del Terminillo",
     "difficolta": "EAI-PD",
     "link": "http://www.caiarezzo.it"
   },
@@ -1795,7 +1795,7 @@
     "data_fine": "2026-02-14",
     "durata_giorni": 2,
     "organizer": "AGLIANA",
-    "descrizione": "Altopiano del Renon (2gg)",
+    "descrizione": "Altopiano del Renon",
     "difficolta": "EAI",
     "link": "https://aglianatrekking.it/"
   },
@@ -1849,7 +1849,7 @@
     "data_fine": "2026-02-15",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Cammino dei tre villaggi (2gg)",
+    "descrizione": "Cammino dei tre villaggi",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -1867,7 +1867,7 @@
     "data_fine": "2026-02-15",
     "durata_giorni": 2,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Notturna al passo della Calla (2gg)",
+    "descrizione": "Notturna al passo della Calla",
     "difficolta": "EAI",
     "link": "www.caipontassieve.it"
   },
@@ -2281,7 +2281,7 @@
     "data_fine": "2026-02-22",
     "durata_giorni": 3,
     "organizer": "CARRARA",
-    "descrizione": "Saint Barthélemy - sci di fondo (3 gg)",
+    "descrizione": "Saint Barthélemy - sci di fondo",
     "difficolta": "F",
     "link": "https://www.caicarrara.it/"
   },
@@ -2299,7 +2299,7 @@
     "data_fine": "2026-02-22",
     "durata_giorni": 3,
     "organizer": "FIVIZZANO",
-    "descrizione": "Ciaspolata Terme di Valdieri (3gg)",
+    "descrizione": "Ciaspolata Terme di Valdieri",
     "difficolta": "EAI-F",
     "link": "www.caifivizzano.it"
   },
@@ -2857,7 +2857,7 @@
     "data_fine": "2026-03-02",
     "durata_giorni": 3,
     "organizer": "AREZZO",
-    "descrizione": "Sentiero degli Dei (3gg)",
+    "descrizione": "Sentiero degli Dei",
     "difficolta": "E",
     "link": "http://www.caiarezzo.it"
   },
@@ -2875,7 +2875,7 @@
     "data_fine": "2026-03-01",
     "durata_giorni": 2,
     "organizer": "CARRARA",
-    "descrizione": "Parco delle Fumarole e le Saline di Volterra (2 gg)",
+    "descrizione": "Parco delle Fumarole e le Saline di Volterra",
     "difficolta": "E",
     "link": "https://www.caicarrara.it/"
   },
@@ -3055,7 +3055,7 @@
     "data_fine": "2026-03-02",
     "durata_giorni": 2,
     "organizer": "PONTEDERA",
-    "descrizione": "RIFUGIO BURIGONE - LAGO SANTO (2gg)",
+    "descrizione": "RIFUGIO BURIGONE - LAGO SANTO",
     "difficolta": "E",
     "link": "https://caipontedera.it/"
   },
@@ -3235,7 +3235,7 @@
     "data_fine": "2026-03-09",
     "durata_giorni": 5,
     "organizer": "PISA",
-    "descrizione": "Gitone Scialpinistico sui Balcani (5gg)",
+    "descrizione": "Gitone Scialpinistico sui Balcani",
     "difficolta": "SA",
     "link": "http://www.caipisa.it/"
   },
@@ -3253,7 +3253,7 @@
     "data_fine": "2026-03-08",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "Con le ciaspole in Val di Funes (4gg)",
+    "descrizione": "Con le ciaspole in Val di Funes",
     "difficolta": "EAI",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -3307,7 +3307,7 @@
     "data_fine": "2026-03-08",
     "durata_giorni": 2,
     "organizer": "PESCIA",
-    "descrizione": "Ciaspolata Piccole Dolomiti Veneto (2 gg)",
+    "descrizione": "Ciaspolata Piccole Dolomiti Veneto",
     "difficolta": "EAI-PD",
     "link": "https://www.caipescia.it/"
   },
@@ -3325,7 +3325,7 @@
     "data_fine": "2026-03-08",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Ciaspolata nel cuore del Pasubio: Rif. Lancia (2 gg)",
+    "descrizione": "Ciaspolata nel cuore del Pasubio: Rif. Lancia",
     "difficolta": "EAI-F",
     "link": "https://www.caiprato.it/"
   },
@@ -3739,7 +3739,7 @@
     "data_fine": "2026-03-15",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Stage Fuoripista Alpi (2 gg)",
+    "descrizione": "Stage Fuoripista Alpi",
     "difficolta": "MSA/BSA",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -4369,7 +4369,7 @@
     "data_fine": "2026-03-22",
     "durata_giorni": 2,
     "organizer": "STIA",
-    "descrizione": "Pitigliano-Sorano (con CAI Grosseto) (2 gg)",
+    "descrizione": "Pitigliano-Sorano (con CAI Grosseto)",
     "difficolta": "E",
     "link": "http://www.caistia.it"
   },
@@ -4891,7 +4891,7 @@
     "data_fine": "2026-03-29",
     "durata_giorni": 3,
     "organizer": "LUCCA",
-    "descrizione": "Gruppo di Fanes (3 gg)",
+    "descrizione": "Gruppo di Fanes",
     "difficolta": "MS/BS",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -4945,7 +4945,7 @@
     "data_fine": "2026-03-29",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Cinque Terre (2 gg)",
+    "descrizione": "Cinque Terre",
     "difficolta": "E",
     "link": "http://cailivorno.it"
   },
@@ -4963,7 +4963,7 @@
     "data_fine": "2026-03-29",
     "durata_giorni": 2,
     "organizer": "MASSA",
-    "descrizione": "Ciaspolata (2 gg)",
+    "descrizione": "Ciaspolata",
     "difficolta": "EAI-F",
     "link": "https://caimassa.com/"
   },
@@ -5017,7 +5017,7 @@
     "data_fine": "2026-03-29",
     "durata_giorni": 2,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Marmore, Stroncone e Piediluco (2 gg)",
+    "descrizione": "Marmore, Stroncone e Piediluco",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -5593,7 +5593,7 @@
     "data_fine": "2026-04-12",
     "durata_giorni": 4,
     "organizer": "FIRENZE",
-    "descrizione": "Isola di Capraia  (4 gg)",
+    "descrizione": "Isola di Capraia",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -5611,7 +5611,7 @@
     "data_fine": "2026-04-12",
     "durata_giorni": 4,
     "organizer": "LIVORNO",
-    "descrizione": "Tre giorni in MTB all’Elba (con CAI Isolad'Elba) (4 gg)",
+    "descrizione": "Tre giorni in MTB all’Elba (con CAI Isolad'Elba)",
     "difficolta": "BC",
     "link": "http:\\\\cailivorno.it"
   },
@@ -5629,7 +5629,7 @@
     "data_fine": "2026-04-15",
     "durata_giorni": 6,
     "organizer": "CASTELNUOVO GARFAGNANA",
-    "descrizione": "Via degli Dei da Bologna a Firenze (6 gg)",
+    "descrizione": "Via degli Dei da Bologna a Firenze",
     "difficolta": "E",
     "link": "www.garfagnanacai.it"
   },
@@ -5647,7 +5647,7 @@
     "data_fine": "2026-04-12",
     "durata_giorni": 3,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Sentiero degli Ulivi (3 gg)",
+    "descrizione": "Sentiero degli Ulivi",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -5683,7 +5683,7 @@
     "data_fine": "2026-04-12",
     "durata_giorni": 2,
     "organizer": "CARRARA",
-    "descrizione": "Trekking tra la Val D'Orcia e la Val di Chiana (2 gg)",
+    "descrizione": "Trekking tra la Val D'Orcia e la Val di Chiana",
     "difficolta": "E",
     "link": "https://www.caicarrara.it/"
   },
@@ -5701,7 +5701,7 @@
     "data_fine": "2026-04-16",
     "durata_giorni": 6,
     "organizer": "LIVORNO",
-    "descrizione": "Valtournenche (6 gg)",
+    "descrizione": "Valtournenche",
     "difficolta": "",
     "link": "http://cailivorno.it"
   },
@@ -5755,7 +5755,7 @@
     "data_fine": "2026-04-18",
     "durata_giorni": 8,
     "organizer": "PONTEDERA",
-    "descrizione": "TREKKING SARDEGNA (8gg)",
+    "descrizione": "TREKKING SARDEGNA",
     "difficolta": "E",
     "link": "https://caipontedera.it/"
   },
@@ -5773,7 +5773,7 @@
     "data_fine": "2026-04-12",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Vie lunghe in Val d’Adige (2gg)",
+    "descrizione": "Vie lunghe in Val d’Adige",
     "difficolta": "",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -5791,7 +5791,7 @@
     "data_fine": "2026-04-12",
     "durata_giorni": 2,
     "organizer": "STIA",
-    "descrizione": "Da rifugio a rifugio nel PFC - Ridracoli (2 gg)",
+    "descrizione": "Da rifugio a rifugio nel PFC - Ridracoli",
     "difficolta": "EE",
     "link": "http://www.caistia.it"
   },
@@ -6277,7 +6277,7 @@
     "data_fine": "2026-04-16",
     "durata_giorni": 2,
     "organizer": "AGLIANA",
-    "descrizione": "Svizzera pesciatina (2gg)",
+    "descrizione": "Svizzera pesciatina",
     "difficolta": "E",
     "link": "https://aglianatrekking.it/"
   },
@@ -6331,7 +6331,7 @@
     "data_fine": "2026-04-18",
     "durata_giorni": 2,
     "organizer": "GROSSETO",
-    "descrizione": "Umbria con castel Viscardo (2 gg)",
+    "descrizione": "Umbria con castel Viscardo",
     "difficolta": "E",
     "link": "http://www.caigrosseto.it/"
   },
@@ -6385,7 +6385,7 @@
     "data_fine": "2026-04-19",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Monte Cusna (2 gg)",
+    "descrizione": "Monte Cusna",
     "difficolta": "BS",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -6403,7 +6403,7 @@
     "data_fine": "2026-04-19",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Apex × CAI Giovani (2 gg)",
+    "descrizione": "Apex × CAI Giovani",
     "difficolta": "",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -6421,7 +6421,7 @@
     "data_fine": "2026-04-19",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "Lago di Garda (2gg)",
+    "descrizione": "Lago di Garda",
     "difficolta": "EEA-PD",
     "link": "https://www.caiscandicci.it/"
   },
@@ -7105,7 +7105,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 3,
     "organizer": "AGLIANA",
-    "descrizione": "Collepardo - Montecassino (3gg)",
+    "descrizione": "Collepardo - Montecassino",
     "difficolta": "E",
     "link": "https://aglianatrekking.it/"
   },
@@ -7123,7 +7123,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 3,
     "organizer": "C.R. FIRENZE",
-    "descrizione": "PARCO ARCHEOMINERARIO E ZONA UMIDA-SAN SILVESTRO (3gg)",
+    "descrizione": "PARCO ARCHEOMINERARIO E ZONA UMIDA-SAN SILVESTRO",
     "difficolta": "E",
     "link": "http://www.caifirenze.it/"
   },
@@ -7141,7 +7141,7 @@
     "data_fine": "2026-04-25",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Valli del Cedra e del Parma (2 gg)",
+    "descrizione": "Valli del Cedra e del Parma",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -7159,7 +7159,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Gita di primavera in Umbria, fra eremi, cascate e sorgenti (3gg)",
+    "descrizione": "Gita di primavera in Umbria, fra eremi, cascate e sorgenti",
     "difficolta": "T-E",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -7177,7 +7177,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Traversata del Sumbra (2gg)",
+    "descrizione": "Traversata del Sumbra",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -7231,7 +7231,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Anello del Prado (2 gg)",
+    "descrizione": "Anello del Prado",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -7303,7 +7303,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 2,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Via di Francesco: Firenze-Pontassieve-Consuma (2gg)",
+    "descrizione": "Via di Francesco: Firenze-Pontassieve-Consuma",
     "difficolta": "E",
     "link": "www.caipontassieve.it"
   },
@@ -7321,7 +7321,7 @@
     "data_fine": "2026-05-01",
     "durata_giorni": 7,
     "organizer": "PRATO",
-    "descrizione": "Selvaggio Blu 3 (7 gg)",
+    "descrizione": "Selvaggio Blu 3",
     "difficolta": "E-EEA-D",
     "link": "https://www.caiprato.it/"
   },
@@ -7339,7 +7339,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Bagni di Petriolo (2 gg)",
+    "descrizione": "Bagni di Petriolo",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -7357,7 +7357,7 @@
     "data_fine": "2026-04-26",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Festa dell’arrampicata a Celsa (2gg)",
+    "descrizione": "Festa dell’arrampicata a Celsa",
     "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -7681,7 +7681,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 6,
     "organizer": "PRATO",
-    "descrizione": "Cilento (6 gg)",
+    "descrizione": "Cilento",
     "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
@@ -7699,7 +7699,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 6,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Valle d'Istri e Salento (6 gg)",
+    "descrizione": "Valle d'Istri e Salento",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -7717,7 +7717,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 4,
     "organizer": "PISA",
-    "descrizione": "Ogliastra (Sardegna) (4gg)",
+    "descrizione": "Ogliastra (Sardegna)",
     "difficolta": "EE",
     "link": "http://www.caipisa.it/"
   },
@@ -7735,7 +7735,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "La Via dei Tusci… in rosa (4gg)",
+    "descrizione": "La Via dei Tusci… in rosa",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -7753,7 +7753,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 3,
     "organizer": "AREZZO",
-    "descrizione": "Il passo del Cerreto (3gg)",
+    "descrizione": "Il passo del Cerreto",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -7771,7 +7771,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 3,
     "organizer": "FIRENZE",
-    "descrizione": "Traversata Apuane (3 gg)",
+    "descrizione": "Traversata Apuane",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -7789,7 +7789,7 @@
     "data_fine": "2026-05-05",
     "durata_giorni": 5,
     "organizer": "GROSSETO",
-    "descrizione": "Via dei bagni, Viareggio bagni di lucca (5 gg)",
+    "descrizione": "Via dei bagni, Viareggio bagni di lucca",
     "difficolta": "E-EE",
     "link": "http://www.caigrosseto.it/"
   },
@@ -7807,7 +7807,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 3,
     "organizer": "LUCCA",
-    "descrizione": "Val Formazza (3 gg)",
+    "descrizione": "Val Formazza",
     "difficolta": "BS/BSA",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -7825,7 +7825,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 3,
     "organizer": "PISA",
-    "descrizione": "Gitone Scialpinistico (3gg)",
+    "descrizione": "Gitone Scialpinistico",
     "difficolta": "SA",
     "link": "http://www.caipisa.it/"
   },
@@ -7843,7 +7843,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 3,
     "organizer": "SCANDICCI",
-    "descrizione": "Trekking sull'Isola di Capraia (3gg)",
+    "descrizione": "Trekking sull'Isola di Capraia",
     "difficolta": "E/EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -7879,7 +7879,7 @@
     "data_fine": "2026-05-04",
     "durata_giorni": 4,
     "organizer": "VALDARNO INFERIORE",
-    "descrizione": "Trekking sull'Etna  (4 gg)",
+    "descrizione": "Trekking sull'Etna",
     "difficolta": "EE",
     "link": "https://www.caivaldarnoinferiore.it/"
   },
@@ -7897,7 +7897,7 @@
     "data_fine": "2026-05-03",
     "durata_giorni": 3,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Trevi Spoleto (3 gg)",
+    "descrizione": "Trevi Spoleto",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -8149,7 +8149,7 @@
     "data_fine": "2026-05-09",
     "durata_giorni": 6,
     "organizer": "PISA",
-    "descrizione": "Alla scoperta del Molise (6gg)",
+    "descrizione": "Alla scoperta del Molise",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -8167,7 +8167,7 @@
     "data_fine": "2026-05-10",
     "durata_giorni": 5,
     "organizer": "BARGA",
-    "descrizione": "Isola di Pantelleria (5 gg)",
+    "descrizione": "Isola di Pantelleria",
     "difficolta": "E",
     "link": "http://www.caibarga.it"
   },
@@ -8203,7 +8203,7 @@
     "data_fine": "2026-05-10",
     "durata_giorni": 3,
     "organizer": "LIVORNO",
-    "descrizione": "Via Francigena da Siena a Bolsena (3 gg)",
+    "descrizione": "Via Francigena da Siena a Bolsena",
     "difficolta": "MC",
     "link": "http:\\\\cailivorno.it"
   },
@@ -8257,7 +8257,7 @@
     "data_fine": "2026-05-10",
     "durata_giorni": 2,
     "organizer": "MASSA",
-    "descrizione": "Traversata Tambura - Rifugio Nello Conti (2 gg)",
+    "descrizione": "Traversata Tambura - Rifugio Nello Conti",
     "difficolta": "EE",
     "link": "https://caimassa.com/"
   },
@@ -8329,7 +8329,7 @@
     "data_fine": "2026-05-10",
     "durata_giorni": 2,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Via di Francesco: Consuma-Stia-Camaldoli (2gg)",
+    "descrizione": "Via di Francesco: Consuma-Stia-Camaldoli",
     "difficolta": "E",
     "link": "www.caipontassieve.it"
   },
@@ -8383,7 +8383,7 @@
     "data_fine": "2026-05-10",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Alto Garda (2 gg)",
+    "descrizione": "Alto Garda",
     "difficolta": "MC-BC",
     "link": "http://www.caisesto.it/"
   },
@@ -8869,7 +8869,7 @@
     "data_fine": "2026-05-19",
     "durata_giorni": 8,
     "organizer": "PRATO",
-    "descrizione": "Minorca: El Camì de Cavalls (Sentiero dei cavai) (8 gg)",
+    "descrizione": "Minorca: El Camì de Cavalls (Sentiero dei cavai)",
     "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
@@ -8887,7 +8887,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 3,
     "organizer": "GROSSETO",
-    "descrizione": "Parco del Circeo, monte Cassino e Gaeta (3 gg)",
+    "descrizione": "Parco del Circeo, monte Cassino e Gaeta",
     "difficolta": "E",
     "link": "http://www.caigrosseto.it/"
   },
@@ -8905,7 +8905,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "CASTELNUOVO GARFAGNANA",
-    "descrizione": "Weekend speleo (2 gg)",
+    "descrizione": "Weekend speleo",
     "difficolta": "EE",
     "link": "www.garfagnanacai.it"
   },
@@ -8923,7 +8923,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 9,
     "organizer": "LIVORNO",
-    "descrizione": "Edimburg e Highlands sud occidentali (9 gg)",
+    "descrizione": "Edimburg e Highlands sud occidentali",
     "difficolta": "E/T",
     "link": "http://cailivorno.it"
   },
@@ -8977,7 +8977,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "SA su ghiacciaio (2 gg)",
+    "descrizione": "SA su ghiacciaio",
     "difficolta": "BSA",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -8995,7 +8995,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "MASSA",
-    "descrizione": "Passo del Lagastrello-Rifugio Mariotti-Lagdei-Passo del Lagastrello (2 gg)",
+    "descrizione": "Passo del Lagastrello-Rifugio Mariotti-Lagdei-Passo del Lagastrello",
     "difficolta": "EE",
     "link": "https://caimassa.com/"
   },
@@ -9031,7 +9031,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Isola d'Elba (2gg)",
+    "descrizione": "Isola d'Elba",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -9049,7 +9049,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Isola d'Elba in MTB (2gg)",
+    "descrizione": "Isola d'Elba in MTB",
     "difficolta": "MC/BC",
     "link": "http://www.caipisa.it/"
   },
@@ -9085,7 +9085,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "Escursione sul Monte Terminillo (2gg)",
+    "descrizione": "Escursione sul Monte Terminillo",
     "difficolta": "EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -9103,7 +9103,7 @@
     "data_fine": "2026-06-05",
     "durata_giorni": 21,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Alla scoperta del Perù (21 gg)",
+    "descrizione": "Alla scoperta del Perù",
     "difficolta": "T-E-EE",
     "link": "http://www.caisesto.it/"
   },
@@ -9139,7 +9139,7 @@
     "data_fine": "2026-05-17",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Alpi Apuane: le Marmitte dei Giganti e il Monte Fiocca (2gg)",
+    "descrizione": "Alpi Apuane: le Marmitte dei Giganti e il Monte Fiocca",
     "difficolta": "EE-A",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -9193,7 +9193,7 @@
     "data_fine": "2026-05-23",
     "durata_giorni": 8,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Meraviglie del Cilento (8 gg)",
+    "descrizione": "Meraviglie del Cilento",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -9571,7 +9571,7 @@
     "data_fine": "2026-05-27",
     "durata_giorni": 8,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Traversata Tirreno-Ionio (8 gg)",
+    "descrizione": "Traversata Tirreno-Ionio",
     "difficolta": "E-EE",
     "link": "http://www.caisesto.it/"
   },
@@ -9607,7 +9607,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 3,
     "organizer": "PESCIA",
-    "descrizione": "Borghi Silenti (3 gg)",
+    "descrizione": "Borghi Silenti",
     "difficolta": "MC",
     "link": "https://www.caipescia.it/"
   },
@@ -9625,7 +9625,7 @@
     "data_fine": "2026-05-25",
     "durata_giorni": 4,
     "organizer": "PONTREMOLI",
-    "descrizione": "Sardegna cammino minerario Santa Barbara (4gg)",
+    "descrizione": "Sardegna cammino minerario Santa Barbara",
     "difficolta": "E",
     "link": "http://www.caipontremoli.it"
   },
@@ -9643,7 +9643,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Nel Parco Naturale del Monte Corno (3gg)",
+    "descrizione": "Nel Parco Naturale del Monte Corno",
     "difficolta": "E",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -9679,7 +9679,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "CARRARA",
-    "descrizione": "Week-End al Rifugio Garnerone (2 gg)",
+    "descrizione": "Week-End al Rifugio Garnerone",
     "difficolta": "E",
     "link": "https://www.caicarrara.it/"
   },
@@ -9697,7 +9697,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "FIRENZE",
-    "descrizione": "Parco del Beigua (2 gg)",
+    "descrizione": "Parco del Beigua",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -9715,7 +9715,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "GROSSETO",
-    "descrizione": "Pizzo d'Uccello (2 gg)",
+    "descrizione": "Pizzo d'Uccello",
     "difficolta": "EE",
     "link": "http://www.caigrosseto.it/"
   },
@@ -9733,7 +9733,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Etruschi: seguendo il Tevere verso la Tuscia e il mare (2 gg)",
+    "descrizione": "Etruschi: seguendo il Tevere verso la Tuscia e il mare",
     "difficolta": "MC",
     "link": "http:\\\\cailivorno.it"
   },
@@ -9751,7 +9751,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Monte Cusna (2gg)",
+    "descrizione": "Monte Cusna",
     "difficolta": "EE",
     "link": "http://www.caipisa.it/"
   },
@@ -9787,7 +9787,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "ONC: Aboca, Sansepolcro e la Riserva Naturale dei Monti Rognosi (2gg)",
+    "descrizione": "ONC: Aboca, Sansepolcro e la Riserva Naturale dei Monti Rognosi",
     "difficolta": "E",
     "link": "https://www.caiscandicci.it/"
   },
@@ -9823,7 +9823,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Sentiero degli Etruschi verso il mare (2 gg)",
+    "descrizione": "Sentiero degli Etruschi verso il mare",
     "difficolta": "MC",
     "link": "http://www.caisesto.it/"
   },
@@ -9841,7 +9841,7 @@
     "data_fine": "2026-05-24",
     "durata_giorni": 2,
     "organizer": "STIA",
-    "descrizione": "Monti della Laga (con CAI Tivoli) (2 gg)",
+    "descrizione": "Monti della Laga (con CAI Tivoli)",
     "difficolta": "EE",
     "link": "http://www.caistia.it"
   },
@@ -10345,7 +10345,7 @@
     "data_fine": "2026-06-06",
     "durata_giorni": 11,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Tra Barbagia e Ogliastra (11 gg)",
+    "descrizione": "Tra Barbagia e Ogliastra",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -10363,7 +10363,7 @@
     "data_fine": "2026-06-02",
     "durata_giorni": 5,
     "organizer": "LUCCA",
-    "descrizione": "Sardegna – Gallura e Asinara (5 gg)",
+    "descrizione": "Sardegna – Gallura e Asinara",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -10381,7 +10381,7 @@
     "data_fine": "2026-05-31",
     "durata_giorni": 2,
     "organizer": "AGLIANA",
-    "descrizione": "Prealpi Gardesane (2 gg)",
+    "descrizione": "Prealpi Gardesane",
     "difficolta": "E",
     "link": "https://aglianatrekking.it/"
   },
@@ -10399,7 +10399,7 @@
     "data_fine": "2026-05-31",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Traversata delle Mainarde (2gg)",
+    "descrizione": "Traversata delle Mainarde",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -10417,7 +10417,7 @@
     "data_fine": "2026-05-31",
     "durata_giorni": 2,
     "organizer": "CARRARA",
-    "descrizione": "Monte Resegone: Ferrata Gamma1 e Centenario (2 gg)",
+    "descrizione": "Monte Resegone: Ferrata Gamma1 e Centenario",
     "difficolta": "EEA-PD",
     "link": "https://www.caicarrara.it/"
   },
@@ -10435,7 +10435,7 @@
     "data_fine": "2026-06-01",
     "durata_giorni": 3,
     "organizer": "FIRENZE",
-    "descrizione": "Alta val Brembana (3 gg)",
+    "descrizione": "Alta val Brembana",
     "difficolta": "EE",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -10453,7 +10453,7 @@
     "data_fine": "2026-06-02",
     "durata_giorni": 4,
     "organizer": "PESCIA",
-    "descrizione": "Parco Nazionale Sirente Velino (4 gg)",
+    "descrizione": "Parco Nazionale Sirente Velino",
     "difficolta": "EE",
     "link": "https://www.caipescia.it/"
   },
@@ -10471,7 +10471,7 @@
     "data_fine": "2026-06-02",
     "durata_giorni": 4,
     "organizer": "SCANDICCI",
-    "descrizione": "Molise: La Via del Tratturo (4gg)",
+    "descrizione": "Molise: La Via del Tratturo",
     "difficolta": "E/EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -10507,7 +10507,7 @@
     "data_fine": "2026-06-02",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "Sulla ciclabile “La Parenzana”  (4gg)",
+    "descrizione": "Sulla ciclabile “La Parenzana”",
     "difficolta": "MTB",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -10525,7 +10525,7 @@
     "data_fine": "2026-06-02",
     "durata_giorni": 4,
     "organizer": "STIA",
-    "descrizione": "Falesia: Sperlonga (4 gg)",
+    "descrizione": "Falesia: Sperlonga",
     "difficolta": "F",
     "link": "http://www.caistia.it"
   },
@@ -10687,7 +10687,7 @@
     "data_fine": "2026-06-06",
     "durata_giorni": 7,
     "organizer": "PISA",
-    "descrizione": "Cammino dei briganti, tra Abruzzo e Lazio (7gg)",
+    "descrizione": "Cammino dei briganti, tra Abruzzo e Lazio",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -10777,7 +10777,7 @@
     "data_fine": "2026-06-02",
     "durata_giorni": 3,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Zingarata all'Isola del Giglio (3 gg)",
+    "descrizione": "Zingarata all'Isola del Giglio",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -10813,7 +10813,7 @@
     "data_fine": "2026-06-05",
     "durata_giorni": 5,
     "organizer": "LIVORNO",
-    "descrizione": "Dolomiti Friulane (5 gg)",
+    "descrizione": "Dolomiti Friulane",
     "difficolta": "EE",
     "link": "http://cailivorno.it"
   },
@@ -10903,7 +10903,7 @@
     "data_fine": "2026-06-09",
     "durata_giorni": 8,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Spagna - Cantabria e Bilbao (8 gg)",
+    "descrizione": "Spagna - Cantabria e Bilbao",
     "difficolta": "E-EE",
     "link": "http://www.caisesto.it/"
   },
@@ -10975,7 +10975,7 @@
     "data_fine": "2026-06-07",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Parco del Frignano in tenda (2 gg)",
+    "descrizione": "Parco del Frignano in tenda",
     "difficolta": "EE",
     "link": "http://cailivorno.it"
   },
@@ -10993,7 +10993,7 @@
     "data_fine": "2026-06-07",
     "durata_giorni": 2,
     "organizer": "PESCIA",
-    "descrizione": "Cuore di Chiara (2 gg)",
+    "descrizione": "Cuore di Chiara",
     "difficolta": "EE",
     "link": "https://www.caipescia.it/"
   },
@@ -11011,7 +11011,7 @@
     "data_fine": "2026-06-07",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "In cammino nei parchi: Foreste casentinesi (2gg)",
+    "descrizione": "In cammino nei parchi: Foreste casentinesi",
     "difficolta": "EE",
     "link": "http://www.caipisa.it/"
   },
@@ -11029,7 +11029,7 @@
     "data_fine": "2026-06-07",
     "durata_giorni": 2,
     "organizer": "SANSEPOLCRO",
-    "descrizione": "Alpi Apuane centrali (2 gg)",
+    "descrizione": "Alpi Apuane centrali",
     "difficolta": "EE",
     "link": "http://www.caisansepolcro.it"
   },
@@ -11047,7 +11047,7 @@
     "data_fine": "2026-06-07",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Le vie lunghe del Monte Corchia (2gg)",
+    "descrizione": "Le vie lunghe del Monte Corchia",
     "difficolta": "F",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -11083,7 +11083,7 @@
     "data_fine": "2026-06-08",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Castelluccio e Monte Vettore (2gg)",
+    "descrizione": "Castelluccio e Monte Vettore",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -11299,7 +11299,7 @@
     "data_fine": "2026-06-08",
     "durata_giorni": 2,
     "organizer": "MARESCA",
-    "descrizione": "Alba al Corno alle Scale (pernottamento al. Rif Montanaro) (2gg)",
+    "descrizione": "Alba al Corno alle Scale (pernottamento al. Rif Montanaro)",
     "difficolta": "EE",
     "link": "https://www.caimaresca.it/"
   },
@@ -11677,7 +11677,7 @@
     "data_fine": "2026-06-12",
     "durata_giorni": 3,
     "organizer": "LIVORNO",
-    "descrizione": "Alta Via dei Parchi in MTB da San Pellegrino in Alpe a Pavana (3 gg)",
+    "descrizione": "Alta Via dei Parchi in MTB da San Pellegrino in Alpe a Pavana",
     "difficolta": "BC",
     "link": "http:\\\\cailivorno.it"
   },
@@ -11749,7 +11749,7 @@
     "data_fine": "2026-06-15",
     "durata_giorni": 4,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Garfagnana Trekking (4 gg)",
+    "descrizione": "Garfagnana Trekking",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -11767,7 +11767,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Appennino parmense: le cime del Parco dei Cento Laghi (3gg)",
+    "descrizione": "Appennino parmense: le cime del Parco dei Cento Laghi",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -11785,7 +11785,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Gole del Garrafo (2gg)",
+    "descrizione": "Gole del Garrafo",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -11875,7 +11875,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Sorgenti del Secchia e la Pietra di Bismantova (2gg)",
+    "descrizione": "Sorgenti del Secchia e la Pietra di Bismantova",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -11893,7 +11893,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Lago Scaffaiolo (2 gg)",
+    "descrizione": "Lago Scaffaiolo",
     "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
@@ -11911,7 +11911,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Intersezionale AG-TER nell’Appennino Tosco-Emiliano (2gg)",
+    "descrizione": "Intersezionale AG-TER nell’Appennino Tosco-Emiliano",
     "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
@@ -11929,7 +11929,7 @@
     "data_fine": "2026-06-15",
     "durata_giorni": 3,
     "organizer": "SCANDICCI",
-    "descrizione": "Traversata nord sud delle Apuane (3gg)",
+    "descrizione": "Traversata nord sud delle Apuane",
     "difficolta": "EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -11947,7 +11947,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Strada delle 52 gallerie (2 gg)",
+    "descrizione": "Strada delle 52 gallerie",
     "difficolta": "E-EE",
     "link": "http://www.caisesto.it/"
   },
@@ -11965,7 +11965,7 @@
     "data_fine": "2026-06-14",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Intersezionale AG-TER nell’Appennino Tosco-Emiliano (2gg)",
+    "descrizione": "Intersezionale AG-TER nell’Appennino Tosco-Emiliano",
     "difficolta": "E",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -12127,7 +12127,7 @@
     "data_fine": "2026-06-19",
     "durata_giorni": 6,
     "organizer": "LIVORNO",
-    "descrizione": "Traversata delle Apuane (6 gg)",
+    "descrizione": "Traversata delle Apuane",
     "difficolta": "EE",
     "link": "http://cailivorno.it"
   },
@@ -12451,7 +12451,7 @@
     "data_fine": "2026-06-24",
     "durata_giorni": 7,
     "organizer": "AREZZO",
-    "descrizione": "Le isole Eolie e i Monti Nebrodi (7gg)",
+    "descrizione": "Le isole Eolie e i Monti Nebrodi",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -12469,7 +12469,7 @@
     "data_fine": "2026-06-21",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "Le ferrate delle Grigne e del Resegone (4gg)",
+    "descrizione": "Le ferrate delle Grigne e del Resegone",
     "difficolta": "EEA",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -12487,7 +12487,7 @@
     "data_fine": "2026-06-21",
     "durata_giorni": 3,
     "organizer": "PISA",
-    "descrizione": "Parco Naz. del Gran Sasso e Monti della Laga (con CAI Amatrice) (3gg)",
+    "descrizione": "Parco Naz. del Gran Sasso e Monti della Laga (con CAI Amatrice)",
     "difficolta": "E-EE",
     "link": "http://www.caipisa.it/"
   },
@@ -12505,7 +12505,7 @@
     "data_fine": "2026-06-24",
     "durata_giorni": 5,
     "organizer": "CARRARA",
-    "descrizione": "Jof di Montasio (2753m) e Monte Canìn (2587m) (5 gg)",
+    "descrizione": "Jof di Montasio (2753m) e Monte Canìn (2587m)",
     "difficolta": "EE",
     "link": "https://www.caicarrara.it/"
   },
@@ -12523,7 +12523,7 @@
     "data_fine": "2026-06-21",
     "durata_giorni": 2,
     "organizer": "CARRARA",
-    "descrizione": "Riserva naturale dell'Alpe della Luna (2 gg)",
+    "descrizione": "Riserva naturale dell'Alpe della Luna",
     "difficolta": "E",
     "link": "https://www.caicarrara.it/"
   },
@@ -12559,7 +12559,7 @@
     "data_fine": "2026-06-21",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Mercatello e Lago Nero (2 gg)",
+    "descrizione": "Mercatello e Lago Nero",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -12613,7 +12613,7 @@
     "data_fine": "2026-06-21",
     "durata_giorni": 2,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Via di Francesco: Camaldoli-B.Prataglia-La Verna (2gg)",
+    "descrizione": "Via di Francesco: Camaldoli-B.Prataglia-La Verna",
     "difficolta": "E",
     "link": "www.caipontassieve.it"
   },
@@ -12685,7 +12685,7 @@
     "data_fine": "2026-06-21",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Solstizio d’Estate in vetta al Procinto (2gg)",
+    "descrizione": "Solstizio d’Estate in vetta al Procinto",
     "difficolta": "EEA",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -12739,7 +12739,7 @@
     "data_fine": "2026-06-23",
     "durata_giorni": 3,
     "organizer": "BARGA",
-    "descrizione": "Grigne – Alpi  (3gg)",
+    "descrizione": "Grigne – Alpi",
     "difficolta": "EEA",
     "link": "http://www.caibarga.it"
   },
@@ -13081,7 +13081,7 @@
     "data_fine": "2026-06-28",
     "durata_giorni": 5,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Vacanza Trekking in Molise (5 gg)",
+    "descrizione": "Vacanza Trekking in Molise",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -13099,7 +13099,7 @@
     "data_fine": "2026-06-28",
     "durata_giorni": 4,
     "organizer": "FIVIZZANO",
-    "descrizione": "Macugnaga - Escursioni ai piedi del Monte Rosa (4gg)",
+    "descrizione": "Macugnaga - Escursioni ai piedi del Monte Rosa",
     "difficolta": "E",
     "link": "www.caifivizzano.it"
   },
@@ -13117,7 +13117,7 @@
     "data_fine": "2026-06-28",
     "durata_giorni": 3,
     "organizer": "AREZZO",
-    "descrizione": "Similaun (3gg)",
+    "descrizione": "Similaun",
     "difficolta": "EEA-PD-",
     "link": "http://www.caiarezzo.it"
   },
@@ -13135,7 +13135,7 @@
     "data_fine": "2026-07-04",
     "durata_giorni": 9,
     "organizer": "C.R. FIRENZE",
-    "descrizione": "SETTIMANA SOCIALE IN DOLOMITI (9gg)",
+    "descrizione": "SETTIMANA SOCIALE IN DOLOMITI",
     "difficolta": "E/EE",
     "link": "http://www.caifirenze.it/"
   },
@@ -13153,7 +13153,7 @@
     "data_fine": "2026-06-28",
     "durata_giorni": 3,
     "organizer": "FIRENZE",
-    "descrizione": "Val di Vizze (3 gg)",
+    "descrizione": "Val di Vizze",
     "difficolta": "EE",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -13189,7 +13189,7 @@
     "data_fine": "2026-06-28",
     "durata_giorni": 3,
     "organizer": "PRATO",
-    "descrizione": "Breithorn (3 gg)",
+    "descrizione": "Breithorn",
     "difficolta": "F",
     "link": "https://www.caiprato.it/"
   },
@@ -13207,7 +13207,7 @@
     "data_fine": "2026-06-28",
     "durata_giorni": 3,
     "organizer": "PRATO",
-    "descrizione": "Cima Libera e Pan di Zucchero (3 gg)",
+    "descrizione": "Cima Libera e Pan di Zucchero",
     "difficolta": "F",
     "link": "https://www.caiprato.it/"
   },
@@ -13261,7 +13261,7 @@
     "data_fine": "2026-07-01",
     "durata_giorni": 5,
     "organizer": "PONTEDERA",
-    "descrizione": "GITONE VAL PUSTERIA  (5gg)",
+    "descrizione": "GITONE VAL PUSTERIA",
     "difficolta": "E-EE",
     "link": "https://caipontedera.it/"
   },
@@ -13549,7 +13549,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 4,
     "organizer": "FIRENZE",
-    "descrizione": "Valle delle Meraviglie (4 gg)",
+    "descrizione": "Valle delle Meraviglie",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -13567,7 +13567,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 3,
     "organizer": "SCANDICCI",
-    "descrizione": "Dolomiti Friulane: traversata da Calalzo di Cadore a Andrazza (3gg)",
+    "descrizione": "Dolomiti Friulane: traversata da Calalzo di Cadore a Andrazza",
     "difficolta": "EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -13585,7 +13585,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 3,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Giro del Marquareis (3 gg)",
+    "descrizione": "Giro del Marquareis",
     "difficolta": "EE",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -13603,7 +13603,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Monte Gorzano (2gg)",
+    "descrizione": "Monte Gorzano",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -13657,7 +13657,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 2,
     "organizer": "FIVIZZANO",
-    "descrizione": "La biodiversità di alta quota in Appennino tra Cusna e Prado (2gg)",
+    "descrizione": "La biodiversità di alta quota in Appennino tra Cusna e Prado",
     "difficolta": "E",
     "link": "www.caifivizzano.it"
   },
@@ -13675,7 +13675,7 @@
     "data_fine": "2026-07-11",
     "durata_giorni": 8,
     "organizer": "LIVORNO",
-    "descrizione": "Gitone estivo (8 gg)",
+    "descrizione": "Gitone estivo",
     "difficolta": "EEA-PD",
     "link": "http://cailivorno.it"
   },
@@ -13693,7 +13693,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Due giorni in Pania (2 gg)",
+    "descrizione": "Due giorni in Pania",
     "difficolta": "EE",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -13729,7 +13729,7 @@
     "data_fine": "2026-07-05",
     "durata_giorni": 2,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Notturna estiva (2gg)",
+    "descrizione": "Notturna estiva",
     "difficolta": "EE",
     "link": "www.caipontassieve.it"
   },
@@ -13747,7 +13747,7 @@
     "data_fine": "2026-07-07",
     "durata_giorni": 4,
     "organizer": "PONTREMOLI",
-    "descrizione": "Gita sociale Valle D'Aosta (4gg)",
+    "descrizione": "Gita sociale Valle D'Aosta",
     "difficolta": "E-EE",
     "link": "http://www.caipontremoli.it"
   },
@@ -13783,7 +13783,7 @@
     "data_fine": "2026-07-11",
     "durata_giorni": 8,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Sentieo Italia in Val d'Aosta (8 gg)",
+    "descrizione": "Sentieo Italia in Val d'Aosta",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -13963,7 +13963,7 @@
     "data_fine": "2026-07-11",
     "durata_giorni": 7,
     "organizer": "SANSEPOLCRO",
-    "descrizione": "Settimana verde - Chiesa val Malenco (7 gg)",
+    "descrizione": "Settimana verde - Chiesa val Malenco",
     "difficolta": "EE",
     "link": "http://www.caisansepolcro.it"
   },
@@ -14053,7 +14053,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 5,
     "organizer": "SIENA",
-    "descrizione": "Le Odle d’Eores e il Sass de Putia (5gg)",
+    "descrizione": "Le Odle d’Eores e il Sass de Putia",
     "difficolta": "EEA",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -14089,7 +14089,7 @@
     "data_fine": "2026-07-13",
     "durata_giorni": 5,
     "organizer": "FIRENZE",
-    "descrizione": "Valle Stura (5 gg)",
+    "descrizione": "Valle Stura",
     "difficolta": "E-EE",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -14107,7 +14107,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "BARGA",
-    "descrizione": "Monte Cinto – Corsica (3 gg)",
+    "descrizione": "Monte Cinto – Corsica",
     "difficolta": "EE",
     "link": "http://www.caibarga.it"
   },
@@ -14125,7 +14125,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "LUCCA",
-    "descrizione": "Alla scoperta della Val Maira (3 gg)",
+    "descrizione": "Alla scoperta della Val Maira",
     "difficolta": "PD",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -14143,7 +14143,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "LUCCA",
-    "descrizione": "Salita Rocca Provenzale (3 gg)",
+    "descrizione": "Salita Rocca Provenzale",
     "difficolta": "",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -14161,7 +14161,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "LUCCA",
-    "descrizione": "Gemmellaggio in Valle d'Aosta (3 gg)",
+    "descrizione": "Gemmellaggio in Valle d'Aosta",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -14179,7 +14179,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "MASSA",
-    "descrizione": "Musica sulle Apuane -Tour Piglionico/Casa Maraini/Rossi/Mosceta (3gg)",
+    "descrizione": "Musica sulle Apuane -Tour Piglionico/Casa Maraini/Rossi/Mosceta",
     "difficolta": "EE",
     "link": "https://caimassa.com/"
   },
@@ -14197,7 +14197,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Sul Ghiacciaio del Similaun (3gg)",
+    "descrizione": "Sul Ghiacciaio del Similaun",
     "difficolta": "EEA-EAI",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -14215,7 +14215,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 3,
     "organizer": "STIA",
-    "descrizione": "Gran Paradiso (3 gg)",
+    "descrizione": "Gran Paradiso",
     "difficolta": "PD",
     "link": "http://www.caistia.it"
   },
@@ -14233,7 +14233,7 @@
     "data_fine": "2026-07-14",
     "durata_giorni": 4,
     "organizer": "CARRARA",
-    "descrizione": "Domes de Miage (3673m): traversata (4 gg)",
+    "descrizione": "Domes de Miage (3673m): traversata",
     "difficolta": "PD",
     "link": "https://www.caicarrara.it/"
   },
@@ -14251,7 +14251,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 2,
     "organizer": "FIRENZE",
-    "descrizione": "Sentiero dei fiori - ferrata (2 gg)",
+    "descrizione": "Sentiero dei fiori - ferrata",
     "difficolta": "EEA-F",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -14269,7 +14269,7 @@
     "data_fine": "2026-07-13",
     "durata_giorni": 3,
     "organizer": "PISA",
-    "descrizione": "Ferrata Lipella e ferrata degli Alpini al Col de Bois (3gg)",
+    "descrizione": "Ferrata Lipella e ferrata degli Alpini al Col de Bois",
     "difficolta": "EEA",
     "link": "http://www.caipisa.it/"
   },
@@ -14323,7 +14323,7 @@
     "data_fine": "2026-07-18",
     "durata_giorni": 8,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Val di Fassa (8 gg)",
+    "descrizione": "Val di Fassa",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -14341,7 +14341,7 @@
     "data_fine": "2026-07-12",
     "durata_giorni": 2,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Trenino del Bernina (2 gg)",
+    "descrizione": "Trenino del Bernina",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -14557,7 +14557,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "Quattro giorni sul Gran Sasso d’Italia (4gg)",
+    "descrizione": "Quattro giorni sul Gran Sasso d’Italia",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -14593,7 +14593,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 3,
     "organizer": "AREZZO",
-    "descrizione": "Sas de la Crusc (3gg)",
+    "descrizione": "Sas de la Crusc",
     "difficolta": "EEA-PD-",
     "link": "http://www.caiarezzo.it"
   },
@@ -14611,7 +14611,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 3,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Ferrate Bocchette alte e centrali (3 gg)",
+    "descrizione": "Ferrate Bocchette alte e centrali",
     "difficolta": "EEA-D",
     "link": "http://www.caisesto.it/"
   },
@@ -14629,7 +14629,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Monte Terminillo e dintorni (3gg)",
+    "descrizione": "Monte Terminillo e dintorni",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -14647,7 +14647,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 2,
     "organizer": "CASTELNUOVO GARFAGNANA",
-    "descrizione": "Alba in Pania (2 gg)",
+    "descrizione": "Alba in Pania",
     "difficolta": "E",
     "link": "www.garfagnanacai.it"
   },
@@ -14683,7 +14683,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 2,
     "organizer": "FIVIZZANO",
-    "descrizione": "Ciarforon, via normale dalla Nord/Est (2gg)",
+    "descrizione": "Ciarforon, via normale dalla Nord/Est",
     "difficolta": "PD",
     "link": "www.caifivizzano.it"
   },
@@ -14701,7 +14701,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 2,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Sasso Lungo Sasso Piatto (2gg)",
+    "descrizione": "Sasso Lungo Sasso Piatto",
     "difficolta": "EEA",
     "link": "www.caipontassieve.it"
   },
@@ -14719,7 +14719,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 2,
     "organizer": "PONTREMOLI",
-    "descrizione": "Valmalenco (2gg)",
+    "descrizione": "Valmalenco",
     "difficolta": "E-EE",
     "link": "http://www.caipontremoli.it"
   },
@@ -14737,7 +14737,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Uscita su roccia: Dolomiti (2 gg)",
+    "descrizione": "Uscita su roccia: Dolomiti",
     "difficolta": "",
     "link": "https://www.caiprato.it/"
   },
@@ -14755,7 +14755,7 @@
     "data_fine": "2026-07-19",
     "durata_giorni": 2,
     "organizer": "VALDARNO INFERIORE",
-    "descrizione": "Pitigliano e le vie cave (2 gg)",
+    "descrizione": "Pitigliano e le vie cave",
     "difficolta": "E",
     "link": "https://www.caivaldarnoinferiore.it/"
   },
@@ -15007,7 +15007,7 @@
     "data_fine": "2026-07-27",
     "durata_giorni": 5,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Parco dell'Ape Veglia (5 gg)",
+    "descrizione": "Parco dell'Ape Veglia",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -15025,7 +15025,7 @@
     "data_fine": "2026-07-25",
     "durata_giorni": 2,
     "organizer": "AGLIANA",
-    "descrizione": "Sentiero Durissini Cadini di Misurina (2 gg)",
+    "descrizione": "Sentiero Durissini Cadini di Misurina",
     "difficolta": "EE",
     "link": "https://aglianatrekking.it/"
   },
@@ -15043,7 +15043,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 3,
     "organizer": "CARRARA",
-    "descrizione": "Rifugio Valasco (Valle Gesso) (3 gg)",
+    "descrizione": "Rifugio Valasco (Valle Gesso)",
     "difficolta": "E",
     "link": "https://www.caicarrara.it/"
   },
@@ -15061,7 +15061,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 3,
     "organizer": "LIVORNO",
-    "descrizione": "Catinaccio d'Antermoia (3 gg)",
+    "descrizione": "Catinaccio d'Antermoia",
     "difficolta": "EEA-PD",
     "link": "http://cailivorno.it"
   },
@@ -15079,7 +15079,7 @@
     "data_fine": "2026-07-27",
     "durata_giorni": 4,
     "organizer": "MASSA",
-    "descrizione": "Uscita Estiva di più giorni (4 gg)",
+    "descrizione": "Uscita Estiva di più giorni",
     "difficolta": "E",
     "link": "https://caimassa.com/"
   },
@@ -15097,7 +15097,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 3,
     "organizer": "PESCIA",
-    "descrizione": "Alta Via delle Dolomiti dal Lago di Braies (3 gg)",
+    "descrizione": "Alta Via delle Dolomiti dal Lago di Braies",
     "difficolta": "EE",
     "link": "https://www.caipescia.it/"
   },
@@ -15115,7 +15115,7 @@
     "data_fine": "2026-07-27",
     "durata_giorni": 4,
     "organizer": "PISA",
-    "descrizione": "Ferrate delle Bocchette (4gg)",
+    "descrizione": "Ferrate delle Bocchette",
     "difficolta": "EEA",
     "link": "http://www.caipisa.it/"
   },
@@ -15133,7 +15133,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 3,
     "organizer": "STIA",
-    "descrizione": "Ferrata Bocchette alte (3 gg)",
+    "descrizione": "Ferrata Bocchette alte",
     "difficolta": "EEA",
     "link": "http://www.caistia.it"
   },
@@ -15151,7 +15151,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 3,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Valle Sabbia (3 gg)",
+    "descrizione": "Valle Sabbia",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -15169,7 +15169,7 @@
     "data_fine": "2026-07-31",
     "durata_giorni": 7,
     "organizer": "AREZZO",
-    "descrizione": "Settimana verde (7gg)",
+    "descrizione": "Settimana verde",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -15205,7 +15205,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "Ferrata sul ruppo delle Pale di San Martino (2gg)",
+    "descrizione": "Ferrata sul ruppo delle Pale di San Martino",
     "difficolta": "EEA-PD",
     "link": "https://www.caiscandicci.it/"
   },
@@ -15223,7 +15223,7 @@
     "data_fine": "2026-07-26",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Con la tenda nell’Appennino centrale (2gg)",
+    "descrizione": "Con la tenda nell’Appennino centrale",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -15331,7 +15331,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 7,
     "organizer": "GROSSETO",
-    "descrizione": "Settimana in Dolomiti (7 gg)",
+    "descrizione": "Settimana in Dolomiti",
     "difficolta": "PD",
     "link": "http://www.caigrosseto.it/"
   },
@@ -15349,7 +15349,7 @@
     "data_fine": "2026-07-31",
     "durata_giorni": 5,
     "organizer": "PONTEDERA",
-    "descrizione": "TREKKING DEI RIFUGI VAL MALENCO (5gg)",
+    "descrizione": "TREKKING DEI RIFUGI VAL MALENCO",
     "difficolta": "EE",
     "link": "https://caipontedera.it/"
   },
@@ -15367,7 +15367,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 3,
     "organizer": "CARRARA",
-    "descrizione": "Giro del Marguareis (3 gg)",
+    "descrizione": "Giro del Marguareis",
     "difficolta": "E",
     "link": "https://www.caicarrara.it/"
   },
@@ -15403,7 +15403,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 3,
     "organizer": "PRATO",
-    "descrizione": "Alta Via del Granito (Lagorai) (3 gg)",
+    "descrizione": "Alta Via del Granito (Lagorai)",
     "difficolta": "EE",
     "link": "https://www.caiprato.it/"
   },
@@ -15421,7 +15421,7 @@
     "data_fine": "2026-08-03",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "Nel Parco Naturale del Monte Avic (4gg)",
+    "descrizione": "Nel Parco Naturale del Monte Avic",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -15439,7 +15439,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 2,
     "organizer": "CASTELNUOVO GARFAGNANA",
-    "descrizione": "Monte Bocco, Acuto e Alpe di Succiso (2 gg)",
+    "descrizione": "Monte Bocco, Acuto e Alpe di Succiso",
     "difficolta": "E",
     "link": "www.garfagnanacai.it"
   },
@@ -15475,7 +15475,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 2,
     "organizer": "MASSA",
-    "descrizione": "Sui ghiacci delle Alpi (2 gg)",
+    "descrizione": "Sui ghiacci delle Alpi",
     "difficolta": "E",
     "link": "https://caimassa.com/"
   },
@@ -15493,7 +15493,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 2,
     "organizer": "PIETRASANTA",
-    "descrizione": "Il Gruppo Famiglie all’Alpe di Puntato (2 gg)",
+    "descrizione": "Il Gruppo Famiglie all’Alpe di Puntato",
     "difficolta": "E",
     "link": "https://www.caipietrasanta.it/"
   },
@@ -15511,7 +15511,7 @@
     "data_fine": "2026-08-08",
     "durata_giorni": 8,
     "organizer": "SIENA",
-    "descrizione": "Da rifugio a rifugio Monti di Fundres e Alpi Breonie di Levante (8gg)",
+    "descrizione": "Da rifugio a rifugio Monti di Fundres e Alpi Breonie di Levante",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -15547,7 +15547,7 @@
     "data_fine": "2026-08-02",
     "durata_giorni": 2,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Val Goglio Orobie (2 gg)",
+    "descrizione": "Val Goglio Orobie",
     "difficolta": "EE",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -15709,7 +15709,7 @@
     "data_fine": "2026-08-07",
     "durata_giorni": 5,
     "organizer": "LIVORNO",
-    "descrizione": "Transappenninica (5 gg)",
+    "descrizione": "Transappenninica",
     "difficolta": "E",
     "link": "http://cailivorno.it"
   },
@@ -15745,7 +15745,7 @@
     "data_fine": "2026-08-09",
     "durata_giorni": 3,
     "organizer": "AREZZO",
-    "descrizione": "Cime d'Auta (3gg)",
+    "descrizione": "Cime d'Auta",
     "difficolta": "EEA",
     "link": "http://www.caiarezzo.it"
   },
@@ -15763,7 +15763,7 @@
     "data_fine": "2026-08-09",
     "durata_giorni": 3,
     "organizer": "PESCIA",
-    "descrizione": "Sentiero dei Fiori (3 gg)",
+    "descrizione": "Sentiero dei Fiori",
     "difficolta": "EEA-D",
     "link": "https://www.caipescia.it/"
   },
@@ -15799,7 +15799,7 @@
     "data_fine": "2026-08-09",
     "durata_giorni": 2,
     "organizer": "FIVIZZANO",
-    "descrizione": "Anello dei Groppi di Caporaghena (2gg)",
+    "descrizione": "Anello dei Groppi di Caporaghena",
     "difficolta": "EEA-F",
     "link": "www.caifivizzano.it"
   },
@@ -15835,7 +15835,7 @@
     "data_fine": "2026-08-09",
     "durata_giorni": 2,
     "organizer": "SANSEPOLCRO",
-    "descrizione": "Sibillini di notte - Rifugio del Farnio (2 gg)",
+    "descrizione": "Sibillini di notte - Rifugio del Farnio",
     "difficolta": "EE",
     "link": "http://www.caisansepolcro.it"
   },
@@ -15979,7 +15979,7 @@
     "data_fine": "2026-08-16",
     "durata_giorni": 4,
     "organizer": "LUCCA",
-    "descrizione": "Ferragosto stellare al Mercatello (4 gg)",
+    "descrizione": "Ferragosto stellare al Mercatello",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -16015,7 +16015,7 @@
     "data_fine": "2026-08-23",
     "durata_giorni": 10,
     "organizer": "LUCCA",
-    "descrizione": "Campo Apex ad Ailefroide (10 gg)",
+    "descrizione": "Campo Apex ad Ailefroide",
     "difficolta": "",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -16051,7 +16051,7 @@
     "data_fine": "2026-08-23",
     "durata_giorni": 4,
     "organizer": "CASTELNUOVO GARFAGNANA",
-    "descrizione": "Valle d'Aosta (4 gg)",
+    "descrizione": "Valle d'Aosta",
     "difficolta": "E",
     "link": "www.garfagnanacai.it"
   },
@@ -16069,7 +16069,7 @@
     "data_fine": "2026-08-23",
     "durata_giorni": 4,
     "organizer": "SCANDICCI",
-    "descrizione": "Trekking sulle Alpi Orobie (4gg)",
+    "descrizione": "Trekking sulle Alpi Orobie",
     "difficolta": "EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -16087,7 +16087,7 @@
     "data_fine": "2026-08-23",
     "durata_giorni": 4,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Anello del Monte Confinale (4 gg)",
+    "descrizione": "Anello del Monte Confinale",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -16123,7 +16123,7 @@
     "data_fine": "2026-08-28",
     "durata_giorni": 7,
     "organizer": "AGLIANA",
-    "descrizione": "San Maritno di Castrozza (7 gg)",
+    "descrizione": "San Maritno di Castrozza",
     "difficolta": "E",
     "link": "https://aglianatrekking.it/"
   },
@@ -16141,7 +16141,7 @@
     "data_fine": "2026-08-23",
     "durata_giorni": 2,
     "organizer": "LUCCA",
-    "descrizione": "Grotte di Soprasasso e Labante (2 gg)",
+    "descrizione": "Grotte di Soprasasso e Labante",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -16177,7 +16177,7 @@
     "data_fine": "2026-09-02",
     "durata_giorni": 12,
     "organizer": "VALDARNO INFERIORE",
-    "descrizione": "Trekking sul Toubkal e Gran Tour del Marocco (12 gg)",
+    "descrizione": "Trekking sul Toubkal e Gran Tour del Marocco",
     "difficolta": "EE",
     "link": "https://www.caivaldarnoinferiore.it/"
   },
@@ -16195,7 +16195,7 @@
     "data_fine": "2026-08-28",
     "durata_giorni": 7,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Settimana Verde Madonna di Campiglio (7 gg)",
+    "descrizione": "Settimana Verde Madonna di Campiglio",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -16285,7 +16285,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 8,
     "organizer": "SIENA",
-    "descrizione": "Vacanza Alpina in Val di Zoldo (8gg)",
+    "descrizione": "Vacanza Alpina in Val di Zoldo",
     "difficolta": "EE-EEA-MTB",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -16321,7 +16321,7 @@
     "data_fine": "2026-08-29",
     "durata_giorni": 6,
     "organizer": "PRATO",
-    "descrizione": "Anello delle Alpi Giulie (6 gg)",
+    "descrizione": "Anello delle Alpi Giulie",
     "difficolta": "EE-EEA-D",
     "link": "https://www.caiprato.it/"
   },
@@ -16339,7 +16339,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 4,
     "organizer": "FIRENZE",
-    "descrizione": "San Gottardo (4 gg)",
+    "descrizione": "San Gottardo",
     "difficolta": "EE",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -16357,7 +16357,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 4,
     "organizer": "FIVIZZANO",
-    "descrizione": "Grande Trek della Valmalenco da rifugio a rifugio (4gg)",
+    "descrizione": "Grande Trek della Valmalenco da rifugio a rifugio",
     "difficolta": "EE",
     "link": "www.caifivizzano.it"
   },
@@ -16375,7 +16375,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 4,
     "organizer": "STIA",
-    "descrizione": "Valle d'Aosta - Escursionismo e Ferrate (4 gg)",
+    "descrizione": "Valle d'Aosta - Escursionismo e Ferrate",
     "difficolta": "E/EEA-F",
     "link": "http://www.caistia.it"
   },
@@ -16393,7 +16393,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 3,
     "organizer": "BARGA",
-    "descrizione": "Gran Sasso d’Italia (3 gg)",
+    "descrizione": "Gran Sasso d’Italia",
     "difficolta": "EE-EEA",
     "link": "http://www.caibarga.it"
   },
@@ -16411,7 +16411,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 3,
     "organizer": "PISA",
-    "descrizione": "Anello del Monviso (con CAI Pinerolo e La Spezia) (3gg)",
+    "descrizione": "Anello del Monviso (con CAI Pinerolo e La Spezia)",
     "difficolta": "EE",
     "link": "http://www.caipisa.it/"
   },
@@ -16429,7 +16429,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 3,
     "organizer": "PONTASSIEVE",
-    "descrizione": "Gran Sasso (3gg)",
+    "descrizione": "Gran Sasso",
     "difficolta": "EEA",
     "link": "www.caipontassieve.it"
   },
@@ -16447,7 +16447,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 3,
     "organizer": "PONTREMOLI",
-    "descrizione": "Val di Zoldo - Pelmo (3gg)",
+    "descrizione": "Val di Zoldo - Pelmo",
     "difficolta": "E-EE",
     "link": "http://www.caipontremoli.it"
   },
@@ -16465,7 +16465,7 @@
     "data_fine": "2026-08-30",
     "durata_giorni": 3,
     "organizer": "PRATO",
-    "descrizione": "Ferrata delle Bocchette Centrali e delle Bocchette Alte (3 gg)",
+    "descrizione": "Ferrata delle Bocchette Centrali e delle Bocchette Alte",
     "difficolta": "EEA",
     "link": "https://www.caiprato.it/"
   },
@@ -16573,7 +16573,7 @@
     "data_fine": "2026-09-04",
     "durata_giorni": 6,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Tricorno, cuore di Slovenia (6 gg)",
+    "descrizione": "Tricorno, cuore di Slovenia",
     "difficolta": "EEA-F",
     "link": "http://www.caisesto.it/"
   },
@@ -16609,7 +16609,7 @@
     "data_fine": "2026-09-03",
     "durata_giorni": 4,
     "organizer": "PONTEDERA",
-    "descrizione": "DOLOMITI DEL BRENTA -FERRATE DELLE BOCCHETTE (4gg)",
+    "descrizione": "DOLOMITI DEL BRENTA -FERRATE DELLE BOCCHETTE",
     "difficolta": "EEA",
     "link": "https://caipontedera.it/"
   },
@@ -16627,7 +16627,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 5,
     "organizer": "LUCCA",
-    "descrizione": "Majella (5 gg)",
+    "descrizione": "Majella",
     "difficolta": "E",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -16645,7 +16645,7 @@
     "data_fine": "2026-09-04",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Parco dell'Arcipelago-Isola d'Elba (2gg)",
+    "descrizione": "Parco dell'Arcipelago-Isola d'Elba",
     "difficolta": "E",
     "link": "http://www.caiarezzo.it"
   },
@@ -16663,7 +16663,7 @@
     "data_fine": "2026-09-04",
     "durata_giorni": 2,
     "organizer": "GROSSETO",
-    "descrizione": "Lago Santo - monte Giovo (2 gg)",
+    "descrizione": "Lago Santo - monte Giovo",
     "difficolta": "EE",
     "link": "http://www.caigrosseto.it/"
   },
@@ -16681,7 +16681,7 @@
     "data_fine": "2026-09-10",
     "durata_giorni": 7,
     "organizer": "LIVORNO",
-    "descrizione": "Corsica (7 gg)",
+    "descrizione": "Corsica",
     "difficolta": "E+",
     "link": "http://cailivorno.it"
   },
@@ -16699,7 +16699,7 @@
     "data_fine": "2026-09-10",
     "durata_giorni": 7,
     "organizer": "PISA",
-    "descrizione": "Pirenei: Carros de Foc (Spagna) (7gg)",
+    "descrizione": "Pirenei: Carros de Foc (Spagna)",
     "difficolta": "EE",
     "link": "http://www.caipisa.it/"
   },
@@ -16717,7 +16717,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 3,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Alta Via dl Granito (3 gg)",
+    "descrizione": "Alta Via dl Granito",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -16753,7 +16753,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Monti Prado e Cusna dal rifugio Battisti (2gg)",
+    "descrizione": "Monti Prado e Cusna dal rifugio Battisti",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -16771,7 +16771,7 @@
     "data_fine": "2026-09-07",
     "durata_giorni": 3,
     "organizer": "CARRARA",
-    "descrizione": "Monte Civetta: ferrate Alleghesi e Tissi (3 gg)",
+    "descrizione": "Monte Civetta: ferrate Alleghesi e Tissi",
     "difficolta": "EEA-D",
     "link": "https://www.caicarrara.it/"
   },
@@ -16789,7 +16789,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 2,
     "organizer": "PESCIA",
-    "descrizione": "Ferrata Lipella (2 gg)",
+    "descrizione": "Ferrata Lipella",
     "difficolta": "EEA-D",
     "link": "https://www.caipescia.it/"
   },
@@ -16807,7 +16807,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "Ferrata sul Monte Schiara (2gg)",
+    "descrizione": "Ferrata sul Monte Schiara",
     "difficolta": "EEA-D",
     "link": "https://www.caiscandicci.it/"
   },
@@ -16843,7 +16843,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Il Lago Santo, il Lago Baccio e il Monte Rondinaio (2gg)",
+    "descrizione": "Il Lago Santo, il Lago Baccio e il Monte Rondinaio",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -16861,7 +16861,7 @@
     "data_fine": "2026-09-06",
     "durata_giorni": 2,
     "organizer": "VALDARNO INFERIORE",
-    "descrizione": "La Vita all'Abetina Reale (2 gg)",
+    "descrizione": "La Vita all'Abetina Reale",
     "difficolta": "E",
     "link": "https://www.caivaldarnoinferiore.it/"
   },
@@ -17185,7 +17185,7 @@
     "data_fine": "2026-09-13",
     "durata_giorni": 6,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Cammino Santa Barbara \"Zaino in spalla\" (6 gg)",
+    "descrizione": "Cammino Santa Barbara \"Zaino in spalla\"",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -17203,7 +17203,7 @@
     "data_fine": "2026-09-16",
     "durata_giorni": 8,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Grecia - Isola di Karpathos (8 gg)",
+    "descrizione": "Grecia - Isola di Karpathos",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -17257,7 +17257,7 @@
     "data_fine": "2026-09-13",
     "durata_giorni": 3,
     "organizer": "AREZZO",
-    "descrizione": "Tour del Mont Fallere (3gg)",
+    "descrizione": "Tour del Mont Fallere",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -17293,7 +17293,7 @@
     "data_fine": "2026-09-13",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Vie lunghe ai Cadini di Misurina (3gg)",
+    "descrizione": "Vie lunghe ai Cadini di Misurina",
     "difficolta": "",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -17311,7 +17311,7 @@
     "data_fine": "2026-09-14",
     "durata_giorni": 4,
     "organizer": "SIENA",
-    "descrizione": "L’Alta Via della Valmalenco e il Sentiero glaciologico Marson (4gg)",
+    "descrizione": "L’Alta Via della Valmalenco e il Sentiero glaciologico Marson",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -17329,7 +17329,7 @@
     "data_fine": "2026-09-13",
     "durata_giorni": 2,
     "organizer": "FIRENZE",
-    "descrizione": "Gran Sasso (2 gg)",
+    "descrizione": "Gran Sasso",
     "difficolta": "EE",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -17419,7 +17419,7 @@
     "data_fine": "2026-09-13",
     "durata_giorni": 2,
     "organizer": "PONTREMOLI",
-    "descrizione": "Val di Scalve-Diga del Gleno-Val Campelli-Pizzo Camino (2gg)",
+    "descrizione": "Val di Scalve-Diga del Gleno-Val Campelli-Pizzo Camino",
     "difficolta": "E-EE",
     "link": "http://www.caipontremoli.it"
   },
@@ -17455,7 +17455,7 @@
     "data_fine": "2026-09-13",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "2 Giorni in tenda - Naturalmente insieme (2 gg)",
+    "descrizione": "2 Giorni in tenda - Naturalmente insieme",
     "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
@@ -17869,7 +17869,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 5,
     "organizer": "LIVORNO",
-    "descrizione": "Tuscia (5 gg)",
+    "descrizione": "Tuscia",
     "difficolta": "E",
     "link": "http://cailivorno.it"
   },
@@ -17887,7 +17887,7 @@
     "data_fine": "2026-09-17",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Valle Gesso (con CAI Livorno) (2gg)",
+    "descrizione": "Valle Gesso (con CAI Livorno)",
     "difficolta": "EE",
     "link": "http://www.caipisa.it/"
   },
@@ -17941,7 +17941,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 3,
     "organizer": "C.R. FIRENZE",
-    "descrizione": "LAGO DI GARDA (3gg)",
+    "descrizione": "LAGO DI GARDA",
     "difficolta": "E",
     "link": "http://www.caifirenze.it/"
   },
@@ -17959,7 +17959,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 3,
     "organizer": "FIRENZE",
-    "descrizione": "Grande Guerra : forte di Monte Festa e Colovrat  (3 gg)",
+    "descrizione": "Grande Guerra : forte di Monte Festa e Colovrat",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -17995,7 +17995,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 3,
     "organizer": "PESCIA",
-    "descrizione": "GTE Cavo Pomonte (3 gg)",
+    "descrizione": "GTE Cavo Pomonte",
     "difficolta": "EE",
     "link": "https://www.caipescia.it/"
   },
@@ -18013,7 +18013,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 3,
     "organizer": "SIENA",
-    "descrizione": "Nel Gruppo del Sirente-Velino (3gg)",
+    "descrizione": "Nel Gruppo del Sirente-Velino",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -18031,7 +18031,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 2,
     "organizer": "BARGA",
-    "descrizione": "Barga – Mare (2 gg)",
+    "descrizione": "Barga – Mare",
     "difficolta": "EE",
     "link": "http://www.caibarga.it"
   },
@@ -18085,7 +18085,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Ferrata Brigata Tridentina e traversata delle Dolomiti di Sella (2 gg)",
+    "descrizione": "Ferrata Brigata Tridentina e traversata delle Dolomiti di Sella",
     "difficolta": "EEA-MD-EE",
     "link": "https://www.caiprato.it/"
   },
@@ -18103,7 +18103,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 2,
     "organizer": "SANSEPOLCRO",
-    "descrizione": "Terminillo (2 gg)",
+    "descrizione": "Terminillo",
     "difficolta": "EE",
     "link": "http://www.caisansepolcro.it"
   },
@@ -18121,7 +18121,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "Val Serenaia (2gg)",
+    "descrizione": "Val Serenaia",
     "difficolta": "EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -18139,7 +18139,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "ONC:Parco Reg.le dei laghi di Suviana e Brasimone: Il bramito del cervo (2gg)",
+    "descrizione": "ONC:Parco Reg.le dei laghi di Suviana e Brasimone: Il bramito del cervo",
     "difficolta": "E",
     "link": "https://www.caiscandicci.it/"
   },
@@ -18193,7 +18193,7 @@
     "data_fine": "2026-09-20",
     "durata_giorni": 2,
     "organizer": "STIA",
-    "descrizione": "Anello delle Grigne (Lago di Como) (2 gg)",
+    "descrizione": "Anello delle Grigne (Lago di Como)",
     "difficolta": "EE",
     "link": "http://www.caistia.it"
   },
@@ -18643,7 +18643,7 @@
     "data_fine": "2026-09-27",
     "durata_giorni": 6,
     "organizer": "LUCCA",
-    "descrizione": "Settimana nazionale dell'escursionismo in Abruzzo  (6 gg)",
+    "descrizione": "Settimana nazionale dell'escursionismo in Abruzzo",
     "difficolta": "EE",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -18679,7 +18679,7 @@
     "data_fine": "2026-09-27",
     "durata_giorni": 3,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Da Sasso Pisano a Pomarance (3 gg)",
+    "descrizione": "Da Sasso Pisano a Pomarance",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -18733,7 +18733,7 @@
     "data_fine": "2026-09-27",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Val di Gesso (con CAI Pisa) (2 gg)",
+    "descrizione": "Val di Gesso (con CAI Pisa)",
     "difficolta": "E",
     "link": "http://cailivorno.it"
   },
@@ -18769,7 +18769,7 @@
     "data_fine": "2026-10-03",
     "durata_giorni": 8,
     "organizer": "PONTEDERA",
-    "descrizione": "PANTELLERIA (8gg)",
+    "descrizione": "PANTELLERIA",
     "difficolta": "T/E",
     "link": "https://caipontedera.it/"
   },
@@ -18787,7 +18787,7 @@
     "data_fine": "2026-09-27",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Dall'Abetone a Pracchia (2 gg)",
+    "descrizione": "Dall'Abetone a Pracchia",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -18805,7 +18805,7 @@
     "data_fine": "2026-09-27",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Parco interregionale del Sasso Simone e Simoncello (2gg)",
+    "descrizione": "Parco interregionale del Sasso Simone e Simoncello",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -18841,7 +18841,7 @@
     "data_fine": "2026-09-27",
     "durata_giorni": 2,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Dolomiti del Brenta (2 gg)",
+    "descrizione": "Dolomiti del Brenta",
     "difficolta": "EEA-PD",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -19255,7 +19255,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 4,
     "organizer": "FIRENZE",
-    "descrizione": "Isola d'Elba - Monte Calamita e Intersezionale Regionale (4 gg)",
+    "descrizione": "Isola d'Elba - Monte Calamita e Intersezionale Regionale",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -19273,7 +19273,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 3,
     "organizer": "PESCIA",
-    "descrizione": "Sentiero degli Dei (3 gg)",
+    "descrizione": "Sentiero degli Dei",
     "difficolta": "EE",
     "link": "https://www.caipescia.it/"
   },
@@ -19291,7 +19291,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 3,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Via Francigena (Lazio) (3 gg)",
+    "descrizione": "Via Francigena (Lazio)",
     "difficolta": "T-E",
     "link": "http://www.caisesto.it/"
   },
@@ -19309,7 +19309,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "BARGA",
-    "descrizione": "Parco della Maremma (2 gg)",
+    "descrizione": "Parco della Maremma",
     "difficolta": "E",
     "link": "http://www.caibarga.it"
   },
@@ -19345,7 +19345,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "FIVIZZANO",
-    "descrizione": "La ferrata del M. Capanne Isola D'Elba (2gg)",
+    "descrizione": "La ferrata del M. Capanne Isola D'Elba",
     "difficolta": "EEA-F",
     "link": "www.caifivizzano.it"
   },
@@ -19363,7 +19363,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Intersezionale Regionale Isola d'Elba (2 gg)",
+    "descrizione": "Intersezionale Regionale Isola d'Elba",
     "difficolta": "EEA-F",
     "link": "http://cailivorno.it"
   },
@@ -19399,7 +19399,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "MASSA",
-    "descrizione": "Parco Arcipelago Isola d' Elba - Intersezionale Reg. Livorno ed Elba (2gg)",
+    "descrizione": "Parco Arcipelago Isola d' Elba - Intersezionale Reg. Livorno ed Elba",
     "difficolta": "E",
     "link": "https://caimassa.com/"
   },
@@ -19435,7 +19435,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "Intersezionale Regionale nel Parco dell'Arcipelago - Isola d'Elba (2gg)",
+    "descrizione": "Intersezionale Regionale nel Parco dell'Arcipelago - Isola d'Elba",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -19471,7 +19471,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Rifugio Forte dei Marmi (2 gg)",
+    "descrizione": "Rifugio Forte dei Marmi",
     "difficolta": "EE/EEA-F",
     "link": "https://www.caiprato.it/"
   },
@@ -19489,7 +19489,7 @@
     "data_fine": "2026-10-10",
     "durata_giorni": 8,
     "organizer": "PRATO",
-    "descrizione": "Aspromonte (8 gg)",
+    "descrizione": "Aspromonte",
     "difficolta": "E",
     "link": "https://www.caiprato.it/"
   },
@@ -19507,7 +19507,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "SCANDICCI",
-    "descrizione": "Pasubio: Strada delle 52 Gallerie (2gg)",
+    "descrizione": "Pasubio: Strada delle 52 Gallerie",
     "difficolta": "EE",
     "link": "https://www.caiscandicci.it/"
   },
@@ -19543,7 +19543,7 @@
     "data_fine": "2026-10-04",
     "durata_giorni": 2,
     "organizer": "VALDARNO INFERIORE",
-    "descrizione": "Intersezionale Regionale all'Isola d’Elba (2 gg)",
+    "descrizione": "Intersezionale Regionale all'Isola d’Elba",
     "difficolta": "E",
     "link": "https://www.caivaldarnoinferiore.it/"
   },
@@ -20011,7 +20011,7 @@
     "data_fine": "2026-10-11",
     "durata_giorni": 5,
     "organizer": "VALDARNO SUPERIORE",
-    "descrizione": "Etna \"Zaino in spalla\" (5 gg)",
+    "descrizione": "Etna \"Zaino in spalla\"",
     "difficolta": "E",
     "link": "http://www.caivaldarnosuperiore.it"
   },
@@ -20029,7 +20029,7 @@
     "data_fine": "2026-10-13",
     "durata_giorni": 5,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Sentiero Italia Futa-Abetone (5 gg)",
+    "descrizione": "Sentiero Italia Futa-Abetone",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -20119,7 +20119,7 @@
     "data_fine": "2026-10-11",
     "durata_giorni": 2,
     "organizer": "PRATO",
-    "descrizione": "Uscita su roccia: Argentario (2 gg)",
+    "descrizione": "Uscita su roccia: Argentario",
     "difficolta": "",
     "link": "https://www.caiprato.it/"
   },
@@ -20137,7 +20137,7 @@
     "data_fine": "2026-10-11",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Cala Cannelle e Orbetello (2 gg)",
+    "descrizione": "Cala Cannelle e Orbetello",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -20155,7 +20155,7 @@
     "data_fine": "2026-10-11",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "La Linea Gotica, i Denti della Vecchia e l’Alpe Tre Potenze (2gg)",
+    "descrizione": "La Linea Gotica, i Denti della Vecchia e l’Alpe Tre Potenze",
     "difficolta": "EE",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -20173,7 +20173,7 @@
     "data_fine": "2026-10-11",
     "durata_giorni": 2,
     "organizer": "SIENA",
-    "descrizione": "Alla scoperta dell’Altopiano del Cansiglio (2gg)",
+    "descrizione": "Alla scoperta dell’Altopiano del Cansiglio",
     "difficolta": "MTB",
     "link": "https://organizzazione.cai.it/sez-siena/programma/"
   },
@@ -20551,7 +20551,7 @@
     "data_fine": "2026-10-18",
     "durata_giorni": 4,
     "organizer": "FIRENZE",
-    "descrizione": "Sentiero di Francesco (4 gg)",
+    "descrizione": "Sentiero di Francesco",
     "difficolta": "E",
     "link": "https://www.gruppoescursionisticoemilioorsini.it/programma-2026/"
   },
@@ -20569,7 +20569,7 @@
     "data_fine": "2026-10-18",
     "durata_giorni": 3,
     "organizer": "C.R. FIRENZE",
-    "descrizione": "ISOLA D'ELBA: CAPOLIVERI - LA FESTA DELL'UVA (3gg)",
+    "descrizione": "ISOLA D'ELBA: CAPOLIVERI - LA FESTA DELL'UVA",
     "difficolta": "E",
     "link": "http://www.caifirenze.it/"
   },
@@ -20587,7 +20587,7 @@
     "data_fine": "2026-10-18",
     "durata_giorni": 3,
     "organizer": "LIVORNO",
-    "descrizione": "Foliage in Appennino, destinazione da definire (3 gg)",
+    "descrizione": "Foliage in Appennino, destinazione da definire",
     "difficolta": "MC/BC",
     "link": "http:\\\\cailivorno.it"
   },
@@ -20605,7 +20605,7 @@
     "data_fine": "2026-10-25",
     "durata_giorni": 10,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Marocco - desert trek (10 gg)",
+    "descrizione": "Marocco - desert trek",
     "difficolta": "EE",
     "link": "http://www.caisesto.it/"
   },
@@ -20659,7 +20659,7 @@
     "data_fine": "2026-10-18",
     "durata_giorni": 2,
     "organizer": "PISA",
-    "descrizione": "EnoTrekking sulle colline del Chianti (2gg)",
+    "descrizione": "EnoTrekking sulle colline del Chianti",
     "difficolta": "E",
     "link": "http://www.caipisa.it/"
   },
@@ -21289,7 +21289,7 @@
     "data_fine": "2026-10-31",
     "durata_giorni": 8,
     "organizer": "PISA",
-    "descrizione": "Dune e oasi del Marocco Meridionale (8gg)",
+    "descrizione": "Dune e oasi del Marocco Meridionale",
     "difficolta": "E-T",
     "link": "http://www.caipisa.it/"
   },
@@ -21397,7 +21397,7 @@
     "data_fine": "2026-10-25",
     "durata_giorni": 2,
     "organizer": "VALDARNO INFERIORE",
-    "descrizione": "Circhi glaciali: Vallone del Monte la Nuda e Alpe di Succiso (2 gg)",
+    "descrizione": "Circhi glaciali: Vallone del Monte la Nuda e Alpe di Succiso",
     "difficolta": "E",
     "link": "https://www.caivaldarnoinferiore.it/"
   },
@@ -21721,7 +21721,7 @@
     "data_fine": "2026-11-01",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Monte Amiata (2 gg)",
+    "descrizione": "Monte Amiata",
     "difficolta": "E",
     "link": "http://cailivorno.it"
   },
@@ -21739,7 +21739,7 @@
     "data_fine": "2026-11-01",
     "durata_giorni": 2,
     "organizer": "MASSA",
-    "descrizione": "Foliage in Casentino - Passo della Calla - Camaldoli (2 gg)",
+    "descrizione": "Foliage in Casentino - Passo della Calla - Camaldoli",
     "difficolta": "E",
     "link": "https://caimassa.com/"
   },
@@ -21919,7 +21919,7 @@
     "data_fine": "2026-11-18",
     "durata_giorni": 13,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Algeria - Tassili N'Ajjar Trek (13 gg)",
+    "descrizione": "Algeria - Tassili N'Ajjar Trek",
     "difficolta": "E-EE",
     "link": "http://www.caisesto.it/"
   },
@@ -22459,7 +22459,7 @@
     "data_fine": "2026-11-15",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Foresta del Casentino  (2 gg)",
+    "descrizione": "Foresta del Casentino",
     "difficolta": "E",
     "link": "http://cailivorno.it"
   },
@@ -23125,7 +23125,7 @@
     "data_fine": "2026-11-29",
     "durata_giorni": 2,
     "organizer": "LIVORNO",
-    "descrizione": "Trekking urbano (2 gg)",
+    "descrizione": "Trekking urbano",
     "difficolta": "T",
     "link": "http://cailivorno.it"
   },
@@ -23143,7 +23143,7 @@
     "data_fine": "2026-11-29",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Sballottata  (2 gg)",
+    "descrizione": "Sballottata",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
@@ -23359,7 +23359,7 @@
     "data_fine": "2026-12-08",
     "durata_giorni": 4,
     "organizer": "LUCCA",
-    "descrizione": "4 giorni per iniziare (4 gg)",
+    "descrizione": "4 giorni per iniziare",
     "difficolta": "MS",
     "link": "http://www.cailucca.it/calendario"
   },
@@ -23395,7 +23395,7 @@
     "data_fine": "2026-12-08",
     "durata_giorni": 4,
     "organizer": "STIA",
-    "descrizione": "Nel Parco Nazionale d'Abruzzo Lazio e Molise (4 gg)",
+    "descrizione": "Nel Parco Nazionale d'Abruzzo Lazio e Molise",
     "difficolta": "E/EE",
     "link": "http://www.caistia.it"
   },
@@ -23485,7 +23485,7 @@
     "data_fine": "2026-12-08",
     "durata_giorni": 2,
     "organizer": "AREZZO",
-    "descrizione": "Riomaggiore Vernazza (2gg)",
+    "descrizione": "Riomaggiore Vernazza",
     "difficolta": "EE",
     "link": "http://www.caiarezzo.it"
   },
@@ -23737,7 +23737,7 @@
     "data_fine": "2026-12-20",
     "durata_giorni": 2,
     "organizer": "SESTO FIORENTINO",
-    "descrizione": "Bonassola e le 5 terre (2 gg)",
+    "descrizione": "Bonassola e le 5 terre",
     "difficolta": "E",
     "link": "http://www.caisesto.it/"
   },
