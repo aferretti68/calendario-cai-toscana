@@ -17,6 +17,7 @@ const filters = {
 const exportButton = document.getElementById("exportCalendar");
 const exportTooltip = document.getElementById("exportTooltip");
 const count = document.getElementById("count");
+const selectedCount = document.getElementById("selectedCount");
 const tbody = document.querySelector("#tbl tbody");
 
 function formatDate(dateString) {
@@ -69,6 +70,7 @@ function init() {
     fill("sezione", [...new Set(events.map(e => e.organizer))].sort());
     fill("tipologia", [...new Set(events.map(e => e.tipologia_descrizione))].sort());
 
+    updateDayFilterAvailability();
     filters.description.addEventListener("input", filtersChanged);
     filters.duration.addEventListener("change", filtersChanged);
     document.getElementById("resetFilters").addEventListener("click", resetFilters);
@@ -82,20 +84,27 @@ function init() {
     }
 }
 
-function getActiveFilters() {
+function getActiveFilterValues() {
     const active = [];
-    if (filters.month.value !== allValue) active.push(["Mese", filters.month.value]);
-    if (filters.day.value !== allValue) active.push(["Giorno", filters.day.value]);
-    if (filters.section.value !== allValue) active.push(["Sezione", filters.section.value]);
-    if (filters.type.value !== allValue) active.push(["Tipologia", filters.type.value]);
-    if (filters.duration.value !== "Tutte") active.push(["Durata", filters.duration.value]);
+    if (filters.month.value !== allValue) active.push(filters.month.value);
+    if (filters.day.value !== allValue) active.push(filters.day.value);
+    if (filters.section.value !== allValue) active.push(filters.section.value);
+    if (filters.type.value !== allValue) active.push(filters.type.value);
+    if (filters.duration.value !== "Tutte") active.push(filters.duration.value);
     if (filters.description.value.trim()) {
-        active.push(["Descrizione", filters.description.value.trim()]);
+        active.push(filters.description.value.trim());
     }
     return active;
 }
 
+function updateDayFilterAvailability() {
+    const monthIsAll = filters.month.value === allValue;
+    filters.day.disabled = monthIsAll;
+    if (monthIsAll) filters.day.value = allValue;
+}
+
 function filtersChanged() {
+    updateDayFilterAvailability();
     selectedEventIds.clear();
     applyFilters();
 }
@@ -172,7 +181,11 @@ function appendTextCell(row, value) {
 }
 
 function updateExportButton() {
-    const hasSelection = filteredEvents.some(event => selectedEventIds.has(String(event.event_id)));
+    const selectionCount = filteredEvents.filter(event =>
+        selectedEventIds.has(String(event.event_id))
+    ).length;
+    selectedCount.textContent = `Eventi selezionati: ${selectionCount}`;
+    const hasSelection = selectionCount > 0;
     exportButton.disabled = !hasSelection;
     const message = hasSelection ? "" : "Seleziona almeno un evento da esportare";
 
@@ -261,8 +274,7 @@ function sanitizeFilenamePart(value) {
 
 function buildFilename() {
     const year = sanitizeFilenamePart(filters.year.value);
-    const filterParts = getActiveFilters()
-        .map(([name, value]) => `${name}-${sanitizeFilenamePart(value)}`);
+    const filterParts = getActiveFilterValues().map(sanitizeFilenamePart);
     const filterSuffix = filterParts.length ? `_${filterParts.join("_")}` : "";
     return `Cai_Toscana_${year}${filterSuffix}.ics`;
 }
