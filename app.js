@@ -1,4 +1,23 @@
 let events = [];
+let filteredEvents = [];
+const selectedEventIds = new Set();
+const allValue = "Tutti";
+const utf8Encoder = new TextEncoder();
+
+const filters = {
+    year: document.getElementById("anno"),
+    month: document.getElementById("mese"),
+    day: document.getElementById("giorno"),
+    section: document.getElementById("sezione"),
+    type: document.getElementById("tipologia"),
+    duration: document.getElementById("durata"),
+    description: document.getElementById("descrizione")
+};
+
+const exportButton = document.getElementById("exportCalendar");
+const exportTooltip = document.getElementById("exportTooltip");
+const count = document.getElementById("count");
+const tbody = document.querySelector("#tbl tbody");
 
 function formatDate(dateString) {
     const d = new Date(dateString);
@@ -14,33 +33,33 @@ async function load() {
     applyFilters();
 }
 
-function fill(id, values, label = "Tutti") {
+function fill(id, values, label = allValue) {
     const select = document.getElementById(id);
     select.innerHTML = "";
     select.add(new Option(label, label));
     values.forEach((value) => {
         select.add(new Option(value, value));
     });
-    select.onchange = applyFilters;
+    select.addEventListener("change", filtersChanged);
 }
 
 function resetFilters() {
     const currentYear = String(new Date().getFullYear());
 
-    if ([...anno.options].some(o => String(o.value) === currentYear)) {
-        anno.value = currentYear;
+    if ([...filters.year.options].some(o => String(o.value) === currentYear)) {
+        filters.year.value = currentYear;
     } else {
-        anno.value = "Tutti";
+        filters.year.value = allValue;
     }
 
-    mese.value = "Tutti";
-    giorno.value = "Tutti";
-    sezione.value = "Tutti";
-    tipologia.value = "Tutti";
-    durata.value = "Tutte";
-    descrizione.value = "";
+    filters.month.value = allValue;
+    filters.day.value = allValue;
+    filters.section.value = allValue;
+    filters.type.value = allValue;
+    filters.duration.value = "Tutte";
+    filters.description.value = "";
 
-    applyFilters();
+    filtersChanged();
 }
 
 function init() {
@@ -50,63 +69,223 @@ function init() {
     fill("sezione", [...new Set(events.map(e => e.organizer))].sort());
     fill("tipologia", [...new Set(events.map(e => e.tipologia_descrizione))].sort());
 
-    descrizione.oninput = applyFilters;
-    durata.onchange = applyFilters;
-
-    document.getElementById("resetFilters")
-        .addEventListener("click", resetFilters);
+    filters.description.addEventListener("input", filtersChanged);
+    filters.duration.addEventListener("change", filtersChanged);
+    document.getElementById("resetFilters").addEventListener("click", resetFilters);
+    exportButton.addEventListener("click", exportSelectedEvents);
 
     const currentYear = String(new Date().getFullYear());
-
-    if ([...anno.options].some(o => String(o.value) === currentYear)) {
-        anno.value = currentYear;
+    if ([...filters.year.options].some(o => String(o.value) === currentYear)) {
+        filters.year.value = currentYear;
     } else {
-        anno.value = "Tutti";
+        filters.year.value = allValue;
     }
 }
 
+function getActiveFilters() {
+    const active = [];
+    if (filters.month.value !== allValue) active.push(["Mese", filters.month.value]);
+    if (filters.day.value !== allValue) active.push(["Giorno", filters.day.value]);
+    if (filters.section.value !== allValue) active.push(["Sezione", filters.section.value]);
+    if (filters.type.value !== allValue) active.push(["Tipologia", filters.type.value]);
+    if (filters.duration.value !== "Tutte") active.push(["Durata", filters.duration.value]);
+    if (filters.description.value.trim()) {
+        active.push(["Descrizione", filters.description.value.trim()]);
+    }
+    return active;
+}
+
+function filtersChanged() {
+    selectedEventIds.clear();
+    applyFilters();
+}
+
 function applyFilters() {
-    let results = events.filter((event) => {
-        if (anno.value !== "Tutti" && String(event.anno) !== anno.value) return false;
-        if (mese.value !== "Tutti" && event.mese_nome !== mese.value) return false;
-        if (giorno.value !== "Tutti" && String(event.giorno) !== giorno.value) return false;
-        if (sezione.value !== "Tutti" && event.organizer !== sezione.value) return false;
-        if (tipologia.value !== "Tutti" && event.tipologia_descrizione !== tipologia.value) return false;
-        if (descrizione.value && !(event.descrizione || "").toLowerCase().includes(descrizione.value.toLowerCase())) return false;
+    filteredEvents = events.filter((event) => {
+        if (filters.year.value !== allValue && String(event.anno) !== filters.year.value) return false;
+        if (filters.month.value !== allValue && event.mese_nome !== filters.month.value) return false;
+        if (filters.day.value !== allValue && String(event.giorno) !== filters.day.value) return false;
+        if (filters.section.value !== allValue && event.organizer !== filters.section.value) return false;
+        if (filters.type.value !== allValue && event.tipologia_descrizione !== filters.type.value) return false;
+        if (filters.description.value &&
+            !(event.descrizione || "").toLowerCase().includes(filters.description.value.toLowerCase())) {
+            return false;
+        }
 
         const duration = event.durata_giorni;
-        if (durata.value === "1 giorno" && duration !== 1) return false;
-        if (durata.value === "2+ giorni" && duration < 2) return false;
-        if (durata.value === "3+ giorni" && duration < 3) return false;
-        if (durata.value === "5+ giorni" && duration < 5) return false;
+        if (filters.duration.value === "1 giorno" && duration !== 1) return false;
+        if (filters.duration.value === "2+ giorni" && duration < 2) return false;
+        if (filters.duration.value === "3+ giorni" && duration < 3) return false;
+        if (filters.duration.value === "5+ giorni" && duration < 5) return false;
 
         return true;
     });
 
-    results.sort((a, b) => a.data_inizio.localeCompare(b.data_inizio));
-
-    const tbody = document.querySelector("#tbl tbody");
+    filteredEvents.sort((a, b) => a.data_inizio.localeCompare(b.data_inizio));
     tbody.innerHTML = "";
 
-    results.forEach((event) => {
+    filteredEvents.forEach((event) => {
         const tr = document.createElement("tr");
-
         if (event.durata_giorni >= 5) tr.className = "verylong";
         else if (event.durata_giorni >= 2) tr.className = "long";
 
-        tr.innerHTML = `
-            <td>${formatDate(event.data_inizio)}</td>
-            <td>${event.durata_giorni}g</td>
-            <td>${event.descrizione}</td>
-            <td>${event.organizer}</td>
-            <td>${event.tipologia_descrizione}</td>
-            <td>${event.difficolta || ""}</td>
-            <td><a href="${event.link}" target="_blank">Apri</a></td>`;
+        const checkboxCell = document.createElement("td");
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.setAttribute("aria-label", `Seleziona ${event.descrizione}`);
+        checkbox.addEventListener("change", () => {
+            const eventId = String(event.event_id);
+            if (checkbox.checked) selectedEventIds.add(eventId);
+            else selectedEventIds.delete(eventId);
+            updateExportButton();
+        });
+        checkboxCell.appendChild(checkbox);
+        tr.appendChild(checkboxCell);
+
+        appendTextCell(tr, formatDate(event.data_inizio));
+        appendTextCell(tr, `${event.durata_giorni}g`);
+        appendTextCell(tr, event.descrizione);
+        appendTextCell(tr, event.organizer);
+        appendTextCell(tr, event.tipologia_descrizione);
+        appendTextCell(tr, event.difficolta || "");
+
+        const linkCell = document.createElement("td");
+        const link = document.createElement("a");
+        link.href = event.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Apri";
+        linkCell.appendChild(link);
+        tr.appendChild(linkCell);
 
         tbody.appendChild(tr);
     });
 
-    count.textContent = `Eventi mostrati: ${results.length}`;
+    count.textContent = `Eventi mostrati: ${filteredEvents.length}`;
+    updateExportButton();
+}
+
+function appendTextCell(row, value) {
+    const cell = document.createElement("td");
+    cell.textContent = value == null ? "" : String(value);
+    row.appendChild(cell);
+}
+
+function updateExportButton() {
+    const hasSelection = filteredEvents.some(event => selectedEventIds.has(String(event.event_id)));
+    exportButton.disabled = !hasSelection;
+    const message = hasSelection ? "" : "Seleziona almeno un evento da esportare";
+
+    if (message) {
+        exportTooltip.title = message;
+        exportTooltip.setAttribute("aria-label", message);
+        exportTooltip.tabIndex = 0;
+    } else {
+        exportTooltip.removeAttribute("title");
+        exportTooltip.removeAttribute("aria-label");
+        exportTooltip.tabIndex = -1;
+    }
+}
+
+function escapeIcsText(value) {
+    return String(value == null ? "" : value)
+        .replace(/\\/g, "\\\\")
+        .replace(/\r\n|\r|\n/g, "\\n")
+        .replace(/;/g, "\\;")
+        .replace(/,/g, "\\,");
+}
+
+function foldIcsLine(line) {
+    let folded = "";
+    let lineBytes = 0;
+
+    for (const character of line) {
+        const characterBytes = utf8Encoder.encode(character).length;
+        if (lineBytes + characterBytes > 75) {
+            folded += "\r\n ";
+            lineBytes = 1;
+        }
+        folded += character;
+        lineBytes += characterBytes;
+    }
+
+    return folded;
+}
+
+function formatIcsDateTime(dateString, time) {
+    return `${dateString.replace(/-/g, "")}T${time}`;
+}
+
+function buildCalendarIcs(selectedEvents) {
+    const dtstamp = new Date().toISOString()
+        .replace(/[-:]/g, "")
+        .replace(/\.\d{3}Z$/, "Z");
+    const lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//CAI Toscana//Calendario Escursioni//IT",
+        "CALSCALE:GREGORIAN"
+    ];
+
+    selectedEvents.forEach((event) => {
+        const details = [`Sezione: ${event.organizer}`];
+        if (event.difficolta) details.push(`Difficoltà: ${event.difficolta}`);
+
+        lines.push(
+            "BEGIN:VEVENT",
+            `UID:event-${event.event_id}@calendar-cai-toscana`,
+            `DTSTAMP:${dtstamp}`,
+            foldIcsLine(`SUMMARY:${escapeIcsText(event.descrizione)}`),
+            `DTSTART:${formatIcsDateTime(event.data_inizio, "070000")}`,
+            `DTEND:${formatIcsDateTime(event.data_fine, "190000")}`,
+            foldIcsLine(`DESCRIPTION:${escapeIcsText(details.join("\n"))}`),
+            foldIcsLine(`URL:${String(event.link || "").replace(/[\r\n]/g, "")}`),
+            foldIcsLine(`CATEGORIES:${escapeIcsText(event.tipologia_descrizione)}`),
+            "END:VEVENT"
+        );
+    });
+
+    lines.push("END:VCALENDAR");
+    return lines.join("\r\n") + "\r\n";
+}
+
+function sanitizeFilenamePart(value) {
+    return String(value)
+        .trim()
+        .replace(/[<>:"/\\|?*\x00-\x1f]/g, "-")
+        .replace(/\s+/g, "-")
+        .replace(/-+/g, "-")
+        .replace(/^[.-]+|[.-]+$/g, "")
+        .slice(0, 30) || "Filtro";
+}
+
+function buildFilename() {
+    const year = sanitizeFilenamePart(filters.year.value);
+    const filterParts = getActiveFilters()
+        .map(([name, value]) => `${name}-${sanitizeFilenamePart(value)}`);
+    const filterSuffix = filterParts.length ? `_${filterParts.join("_")}` : "";
+    return `Cai_Toscana_${year}${filterSuffix}.ics`;
+}
+
+function exportSelectedEvents() {
+    const selectedEvents = filteredEvents.filter(event =>
+        selectedEventIds.has(String(event.event_id))
+    );
+    if (!selectedEvents.length) {
+        updateExportButton();
+        return;
+    }
+
+    const calendar = buildCalendarIcs(selectedEvents);
+    const blob = new Blob([calendar], { type: "text/calendar;charset=utf-8" });
+    const downloadUrl = URL.createObjectURL(blob);
+    const downloadLink = document.createElement("a");
+    downloadLink.href = downloadUrl;
+    downloadLink.download = buildFilename();
+    document.body.appendChild(downloadLink);
+    downloadLink.click();
+    downloadLink.remove();
+    URL.revokeObjectURL(downloadUrl);
 }
 
 load();

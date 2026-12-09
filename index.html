@@ -17,8 +17,13 @@
 <div><label for="durata">Durata</label><select id="durata"><option>Tutte</option><option>1 giorno</option><option>2+ giorni</option><option>3+ giorni</option><option>5+ giorni</option></select></div>
 <div><label for="descrizione">Descrizione</label><input id="descrizione" placeholder="Cerca nella descrizione..."></div>
 </div>
-<div class="actions"><button id="resetFilters">Azzera Filtri</button></div>
+<div class="actions">
+<button id="resetFilters" type="button">Azzera Filtri</button>
+<span id="exportTooltip" class="tooltip-wrapper">
+<button id="exportCalendar" type="button" disabled>Esporta per Google Calendar</button>
+</span>
+</div>
 <p id="count"></p>
-<table id="tbl"><thead><tr><th>Data Inizio</th><th>Durata</th><th>Descrizione</th><th>Sezione</th><th>Tipologia</th><th>Diff.</th><th>Link</th></tr></thead><tbody></tbody></table>
+<table id="tbl"><thead><tr><th scope="col">Seleziona</th><th scope="col">Data Inizio</th><th scope="col">Durata</th><th scope="col">Descrizione</th><th scope="col">Sezione</th><th scope="col">Tipologia</th><th scope="col">Difficoltà</th><th scope="col">Link</th></tr></thead><tbody></tbody></table>
 <script src="app.js"></script>
 </body></html>
