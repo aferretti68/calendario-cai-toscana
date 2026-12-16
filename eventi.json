@@ -39407,24 +39407,6 @@
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
     "giorno": 5,
-    "tipologia_id": "***",
-    "tipologia_descrizione": "Piu Tipologie",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
-    "data_inizio": "2027-12-05",
-    "data_fine": "2027-12-05",
-    "durata_giorni": 1,
-    "organizer": "CARRARA",
-    "descrizione": "Pranzo Sociale",
-    "difficolta": "-",
-    "link": "https://www.caicarrara.it/commissioni/escursionismo/commissione-escursionismo/item/436-programma-delle-attivita-sociali-dell-anno-2027.html"
-  },
-  {
-    "event_id": 2191,
-    "anno": 2027,
-    "mese_numero": 12,
-    "mese_nome": "DICEMBRE",
-    "giorno": 5,
     "tipologia_id": "ESC",
     "tipologia_descrizione": "Escursionismo",
     "gruppo_id": 3,
@@ -39438,7 +39420,7 @@
     "link": "https://organizzazione.cai.it/sez-livorno/"
   },
   {
-    "event_id": 2192,
+    "event_id": 2191,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39456,7 +39438,7 @@
     "link": "https://www.caipescia.it/"
   },
   {
-    "event_id": 2193,
+    "event_id": 2192,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39474,7 +39456,7 @@
     "link": "https://www.caiprato.it"
   },
   {
-    "event_id": 2194,
+    "event_id": 2193,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39492,25 +39474,7 @@
     "link": "https://www.caiprato.it"
   },
   {
-    "event_id": 2195,
-    "anno": 2027,
-    "mese_numero": 12,
-    "mese_nome": "DICEMBRE",
-    "giorno": 5,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
-    "data_inizio": "2027-12-05",
-    "data_fine": "2027-12-05",
-    "durata_giorni": 1,
-    "organizer": "SANSEPOLCRO",
-    "descrizione": "Pranzo sociale",
-    "difficolta": "EC",
-    "link": "https://www.caisansepolcro.it/calendario-2027/"
-  },
-  {
-    "event_id": 2196,
+    "event_id": 2194,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39528,7 +39492,7 @@
     "link": "www.caivaldarnosuperiore.it"
   },
   {
-    "event_id": 2197,
+    "event_id": 2195,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39546,7 +39510,7 @@
     "link": "https://www.caicarrara.it/commissioni/escursionismo/commissione-escursionismo/item/436-programma-delle-attivita-sociali-dell-anno-2027.html"
   },
   {
-    "event_id": 2198,
+    "event_id": 2196,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39564,7 +39528,7 @@
     "link": "https://organizzazione.cai.it/sez-livorno/"
   },
   {
-    "event_id": 2199,
+    "event_id": 2197,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39582,7 +39546,7 @@
     "link": "https://www.caimassa.com/"
   },
   {
-    "event_id": 2200,
+    "event_id": 2198,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39600,7 +39564,7 @@
     "link": "https://www.caimassa.com/"
   },
   {
-    "event_id": 2201,
+    "event_id": 2199,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39618,7 +39582,7 @@
     "link": "https://www.caicarrara.it/commissioni/escursionismo/commissione-escursionismo/item/436-programma-delle-attivita-sociali-dell-anno-2027.html"
   },
   {
-    "event_id": 2202,
+    "event_id": 2200,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39636,7 +39600,7 @@
     "link": "https://www.caimassa.com/"
   },
   {
-    "event_id": 2203,
+    "event_id": 2201,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39654,25 +39618,7 @@
     "link": "https://www.caiprato.it"
   },
   {
-    "event_id": 2204,
-    "anno": 2027,
-    "mese_numero": 12,
-    "mese_nome": "DICEMBRE",
-    "giorno": 12,
-    "tipologia_id": "ESC",
-    "tipologia_descrizione": "Escursionismo",
-    "gruppo_id": 3,
-    "gruppo_descrizione": "Escursionismo",
-    "data_inizio": "2027-12-12",
-    "data_fine": "2027-12-12",
-    "durata_giorni": 1,
-    "organizer": "STIA",
-    "descrizione": "Pranzo degli Auguri",
-    "difficolta": "E",
-    "link": "https://caistia.it/"
-  },
-  {
-    "event_id": 2205,
+    "event_id": 2202,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39690,7 +39636,7 @@
     "link": "http://www.caiviareggio.it"
   },
   {
-    "event_id": 2206,
+    "event_id": 2203,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39708,7 +39654,7 @@
     "link": "https://www.caiprato.it"
   },
   {
-    "event_id": 2207,
+    "event_id": 2204,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39726,7 +39672,7 @@
     "link": "https://www.caipescia.it/"
   },
   {
-    "event_id": 2208,
+    "event_id": 2205,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39744,7 +39690,7 @@
     "link": "https://www.caiprato.it"
   },
   {
-    "event_id": 2209,
+    "event_id": 2206,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
@@ -39762,7 +39708,7 @@
     "link": "http://www.caigrosseto.it"
   },
   {
-    "event_id": 2210,
+    "event_id": 2207,
     "anno": 2027,
     "mese_numero": 12,
     "mese_nome": "DICEMBRE",
