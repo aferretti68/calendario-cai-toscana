@@ -256,6 +256,7 @@ function buildCalendarIcs(selectedEvents) {
     selectedEvents.forEach((event) => {
         const details = [`Sezione: ${event.organizer}`];
         if (event.difficolta) details.push(`Difficoltà: ${event.difficolta}`);
+        if (event.durata_giorni > 1) details.push(`Durata: ${event.durata_giorni} giorni`);
         const eventLink = String(event.link || "").replace(/[\r\n]/g, "");
         if (eventLink) details.push("", `Link:  ${eventLink}`);
 
