@@ -16,6 +16,7 @@ const filters = {
 
 const exportButton = document.getElementById("exportCalendar");
 const exportTooltip = document.getElementById("exportTooltip");
+const selectAllCheckbox = document.getElementById("selectAllEvents");
 const count = document.getElementById("count");
 const selectedCount = document.getElementById("selectedCount");
 const tbody = document.querySelector("#tbl tbody");
@@ -75,6 +76,14 @@ function init() {
     filters.duration.addEventListener("change", filtersChanged);
     document.getElementById("resetFilters").addEventListener("click", resetFilters);
     exportButton.addEventListener("click", exportSelectedEvents);
+    selectAllCheckbox.addEventListener("change", () => {
+        filteredEvents.forEach((event) => {
+            const eventId = String(event.event_id);
+            if (selectAllCheckbox.checked) selectedEventIds.add(eventId);
+            else selectedEventIds.delete(eventId);
+        });
+        applyFilters();
+    });
 
     const currentYear = String(new Date().getFullYear());
     if ([...filters.year.options].some(o => String(o.value) === currentYear)) {
@@ -141,6 +150,7 @@ function applyFilters() {
         const checkboxCell = document.createElement("td");
         const checkbox = document.createElement("input");
         checkbox.type = "checkbox";
+        checkbox.checked = selectedEventIds.has(String(event.event_id));
         checkbox.setAttribute("aria-label", `Seleziona ${event.descrizione}`);
         checkbox.addEventListener("change", () => {
             const eventId = String(event.event_id);
@@ -185,6 +195,9 @@ function updateExportButton() {
         selectedEventIds.has(String(event.event_id))
     ).length;
     selectedCount.textContent = `Eventi selezionati: ${selectionCount}`;
+    selectAllCheckbox.checked = filteredEvents.length > 0 && selectionCount === filteredEvents.length;
+    selectAllCheckbox.indeterminate = selectionCount > 0 && selectionCount < filteredEvents.length;
+    selectAllCheckbox.disabled = filteredEvents.length === 0;
     const hasSelection = selectionCount > 0;
     exportButton.disabled = !hasSelection;
     const message = hasSelection ? "" : "Seleziona almeno un evento da esportare";
@@ -243,6 +256,8 @@ function buildCalendarIcs(selectedEvents) {
     selectedEvents.forEach((event) => {
         const details = [`Sezione: ${event.organizer}`];
         if (event.difficolta) details.push(`Difficoltà: ${event.difficolta}`);
+        const eventLink = String(event.link || "").replace(/[\r\n]/g, "");
+        if (eventLink) details.push("", `Link:  ${eventLink}`);
 
         lines.push(
             "BEGIN:VEVENT",
@@ -252,8 +267,13 @@ function buildCalendarIcs(selectedEvents) {
             `DTSTART:${formatIcsDateTime(event.data_inizio, "070000")}`,
             `DTEND:${formatIcsDateTime(event.data_fine, "190000")}`,
             foldIcsLine(`DESCRIPTION:${escapeIcsText(details.join("\n"))}`),
-            foldIcsLine(`URL:${String(event.link || "").replace(/[\r\n]/g, "")}`),
+            foldIcsLine(`URL:${eventLink}`),
             foldIcsLine(`CATEGORIES:${escapeIcsText(event.tipologia_descrizione)}`),
+            "BEGIN:VALARM",
+            "ACTION:DISPLAY",
+            "DESCRIPTION:Promemoria evento",
+            "TRIGGER:-P5DT13H",
+            "END:VALARM",
             "END:VEVENT"
         );
     });

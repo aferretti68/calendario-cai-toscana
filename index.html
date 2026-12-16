@@ -18,15 +18,15 @@
 <div><label for="descrizione">Descrizione</label><input id="descrizione" placeholder="Cerca nella descrizione..."></div>
 </div>
 <div class="actions">
-<button id="resetFilters" type="button">Azzera Filtri</button>
+<button id="resetFilters" type="button" title="Ripristina i filtri ai valori iniziali">Azzera Filtri</button>
 <span id="exportTooltip" class="tooltip-wrapper">
-<button id="exportCalendar" type="button" disabled>Esporta per Google Calendar</button>
+<button id="exportCalendar" type="button" title="Importa il file ICS generato in Google\Apple Calendar" disabled>Esporta file ICS</button>
 </span>
 </div>
 <div class="event-counts">
 <p id="count">Eventi mostrati: 0</p>
 <p id="selectedCount">Eventi selezionati: 0</p>
 </div>
-<table id="tbl"><thead><tr><th scope="col">Seleziona</th><th scope="col">Data Inizio</th><th scope="col">Durata</th><th scope="col">Descrizione</th><th scope="col">Sezione</th><th scope="col">Tipologia</th><th scope="col">Difficoltà</th><th scope="col">Link</th></tr></thead><tbody></tbody></table>
+<table id="tbl"><thead><tr><th scope="col"><label for="selectAllEvents">Seleziona</label> <input id="selectAllEvents" type="checkbox" aria-label="Seleziona tutti gli eventi mostrati"></th><th scope="col">Data Inizio</th><th scope="col">Durata</th><th scope="col">Descrizione</th><th scope="col">Sezione</th><th scope="col">Tipologia</th><th scope="col">Difficoltà</th><th scope="col">Link</th></tr></thead><tbody></tbody></table>
 <script src="app.js"></script>
 </body></html>
