@@ -1,6 +1,7 @@
 body{font-family:Arial,sans-serif;margin:20px}.filters{display:grid;grid-template-columns:repeat(7,minmax(120px,1fr));gap:8px;margin-bottom:12px;align-items:end}.filters>div{display:flex;flex-direction:column}.filters label{font-weight:bold;margin-bottom:4px;font-size:.9rem}.actions{display:flex;align-items:center;gap:8px;margin-bottom:15px}.actions button{height:38px;padding:0 16px;cursor:pointer;border:1px solid #999;background:#f2f2f2;border-radius:4px}.actions button:hover{background:#e8e8e8}.actions button:disabled{cursor:not-allowed;opacity:.6}.tooltip-wrapper{display:inline-flex}.event-counts{display:flex;align-items:center;gap:18px;margin:0 0 15px}.event-counts p{margin:0}table{width:100%;border-collapse:collapse}th,td{border:1px solid #ccc;padding:6px}th{background:#eee}tr.long{background:#eef}tr.verylong{background:#dfd}
 
-body{box-sizing:border-box;height:100vh;margin:0;padding:20px;display:flex;flex-direction:column;overflow:hidden}
+html{height:100%;overflow:hidden}
+body{position:fixed;inset:0;box-sizing:border-box;margin:0;padding:20px;display:flex;flex-direction:column;overflow:hidden}
 h1,.filters,.actions,.event-counts{flex:0 0 auto}
-.table-scroll{flex:1 1 auto;min-height:0;overflow:auto}
+.table-scroll{flex:1 1 0%;height:0;min-height:0;overflow-y:auto;overflow-x:auto;overscroll-behavior:contain}
 #tbl thead th{position:sticky;top:0;z-index:1}
