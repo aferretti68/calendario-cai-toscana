@@ -175,7 +175,14 @@ function applyFilters() {
         checkboxCell.appendChild(checkbox);
         tr.appendChild(checkboxCell);
 
-        appendTextCell(tr, formatDate(event.data_inizio));
+        const dateCell = document.createElement("td");
+        const formattedDate = formatDate(event.data_inizio);
+        dateCell.append(document.createTextNode(formattedDate.slice(0, -4)));
+        const century = document.createElement("span");
+        century.className = "desktop-only";
+        century.textContent = formattedDate.slice(-4, -2);
+        dateCell.append(century, document.createTextNode(formattedDate.slice(-2)));
+        tr.appendChild(dateCell);
         appendTextCell(tr, `${event.durata_giorni}g`);
         appendTextCell(tr, event.descrizione);
         appendTextCell(tr, event.organizer);
