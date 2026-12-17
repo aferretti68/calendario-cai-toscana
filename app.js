@@ -3,6 +3,20 @@ let filteredEvents = [];
 const selectedEventIds = new Set();
 const allValue = "Tutti";
 const utf8Encoder = new TextEncoder();
+const TIPOLOGIA_ICS_COLORI = {
+    "AG": "yellow",
+    "EAI": "powderblue",
+    "EEA": "darkseagreen",
+    "ESC": "seagreen",
+    "F/B": "orange",
+    "JUN": "moccasin",
+    "MTB": "lightsalmon",
+    "SCI": "lightsteelblue",
+    "SEN": "darkslategray",
+    "SPE": "darkgoldenrod",
+    "TOR": "darkslateblue",
+    "***": "deepskyblue"
+};
 
 const filters = {
     year: document.getElementById("anno"),
@@ -254,13 +268,16 @@ function buildCalendarIcs(selectedEvents) {
     ];
 
     selectedEvents.forEach((event) => {
-        const details = [`Sezione: ${event.organizer}`];
+        const details = [
+            `Sezione: ${event.organizer}`,
+            `Tipologia: ${event.tipologia_descrizione}`
+        ];
         if (event.difficolta) details.push(`Difficoltà: ${event.difficolta}`);
         if (event.durata_giorni > 1) details.push(`Durata: ${event.durata_giorni} giorni`);
         const eventLink = String(event.link || "").replace(/[\r\n]/g, "");
         if (eventLink) details.push("", `Link:  ${eventLink}`);
 
-        lines.push(
+        const eventLines = [
             "BEGIN:VEVENT",
             `UID:event-${event.event_id}@calendar-cai-toscana`,
             `DTSTAMP:${dtstamp}`,
@@ -269,7 +286,11 @@ function buildCalendarIcs(selectedEvents) {
             `DTEND:${formatIcsDateTime(event.data_fine, "190000")}`,
             foldIcsLine(`DESCRIPTION:${escapeIcsText(details.join("\n"))}`),
             foldIcsLine(`URL:${eventLink}`),
-            foldIcsLine(`CATEGORIES:${escapeIcsText(event.tipologia_descrizione)}`),
+            foldIcsLine(`CATEGORIES:${escapeIcsText(event.tipologia_descrizione)}`)
+        ];
+        const eventColor = TIPOLOGIA_ICS_COLORI[event.tipologia_id];
+        if (eventColor) eventLines.push(`COLOR:${eventColor}`);
+        eventLines.push(
             "BEGIN:VALARM",
             "ACTION:DISPLAY",
             "DESCRIPTION:Promemoria evento",
@@ -277,6 +298,7 @@ function buildCalendarIcs(selectedEvents) {
             "END:VALARM",
             "END:VEVENT"
         );
+        lines.push(...eventLines);
     });
 
     lines.push("END:VCALENDAR");
