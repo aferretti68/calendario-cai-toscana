@@ -120,6 +120,14 @@ function getActiveFilterValues() {
     return active;
 }
 
+function hasExportRefiningFilter() {
+    return filters.month.value !== allValue ||
+        filters.day.value !== allValue ||
+        filters.section.value !== allValue ||
+        filters.type.value !== allValue ||
+        filters.duration.value !== "Tutte";
+}
+
 function updateDayFilterAvailability() {
     const monthIsAll = filters.month.value === allValue;
     filters.day.disabled = monthIsAll;
@@ -220,8 +228,13 @@ function updateExportButton() {
     selectAllCheckbox.indeterminate = selectionCount > 0 && selectionCount < filteredEvents.length;
     selectAllCheckbox.disabled = filteredEvents.length === 0;
     const hasSelection = selectionCount > 0;
-    exportButton.disabled = !hasSelection;
-    const message = hasSelection ? "" : "Seleziona almeno un evento da esportare";
+    const hasRefiningFilter = hasExportRefiningFilter();
+    exportButton.disabled = !hasSelection || !hasRefiningFilter;
+    const message = !hasSelection
+        ? "Seleziona almeno un evento da esportare"
+        : !hasRefiningFilter
+            ? "Seleziona almeno un filtro oltre ad Anno e Descrizione"
+            : "";
 
     if (message) {
         exportTooltip.title = message;
@@ -333,7 +346,7 @@ function exportSelectedEvents() {
     const selectedEvents = filteredEvents.filter(event =>
         selectedEventIds.has(String(event.event_id))
     );
-    if (!selectedEvents.length) {
+    if (!selectedEvents.length || !hasExportRefiningFilter()) {
         updateExportButton();
         return;
     }
